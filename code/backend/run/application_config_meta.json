@@ -1,0 +1,324 @@
+{
+  "keys": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/config/config.default.ts",
+  "security": {
+    "csrf": {
+      "enable": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/config/config.default.ts",
+      "type": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-security/config/config.default.js",
+      "ignoreJSON": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-security/config/config.default.js",
+      "useSession": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-security/config/config.default.js",
+      "cookieName": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-security/config/config.default.js",
+      "sessionName": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-security/config/config.default.js",
+      "headerName": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-security/config/config.default.js",
+      "bodyName": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-security/config/config.default.js",
+      "queryName": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-security/config/config.default.js",
+      "rotateWhenInvalid": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-security/config/config.default.js",
+      "supportedRequests": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-security/config/config.default.js",
+      "refererWhiteList": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-security/config/config.default.js",
+      "cookieOptions": {
+        "signed": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-security/config/config.default.js"
+      }
+    },
+    "domainWhiteList": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-security/config/config.default.js",
+    "protocolWhiteList": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-security/config/config.default.js",
+    "defaultMiddleware": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-security/config/config.default.js",
+    "xframe": {
+      "enable": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-security/config/config.default.js",
+      "value": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-security/config/config.default.js"
+    },
+    "hsts": {
+      "enable": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-security/config/config.local.js",
+      "maxAge": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-security/config/config.default.js",
+      "includeSubdomains": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-security/config/config.default.js"
+    },
+    "dta": {
+      "enable": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-security/config/config.default.js"
+    },
+    "methodnoallow": {
+      "enable": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-security/config/config.default.js"
+    },
+    "noopen": {
+      "enable": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-security/config/config.default.js"
+    },
+    "nosniff": {
+      "enable": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-security/config/config.default.js"
+    },
+    "referrerPolicy": {
+      "enable": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-security/config/config.default.js",
+      "value": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-security/config/config.default.js"
+    },
+    "xssProtection": {
+      "enable": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-security/config/config.default.js",
+      "value": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-security/config/config.default.js"
+    },
+    "csp": {
+      "enable": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-security/config/config.default.js",
+      "policy": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-security/config/config.default.js"
+    },
+    "ssrf": {
+      "ipBlackList": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-security/config/config.default.js",
+      "ipExceptionList": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-security/config/config.default.js",
+      "hostnameExceptionList": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-security/config/config.default.js",
+      "checkAddress": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-security/config/config.default.js"
+    }
+  },
+  "middleware": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/config/config.default.ts",
+  "cors": {
+    "origin": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/config/config.default.ts",
+    "allowMethods": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/config/config.default.ts"
+  },
+  "jwt": {
+    "secret": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/config/config.default.ts",
+    "enable": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-jwt/config/config.default.js"
+  },
+  "sequelize": {
+    "dialect": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/config/config.default.ts",
+    "host": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/config/config.default.ts",
+    "port": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/config/config.default.ts",
+    "database": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/config/config.default.ts",
+    "username": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/config/config.default.ts",
+    "password": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/config/config.default.ts",
+    "timezone": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/config/config.default.ts",
+    "define": {
+      "underscored": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/config/config.default.ts",
+      "freezeTableName": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/config/config.default.ts"
+    }
+  },
+  "multipart": {
+    "mode": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/config/config.default.ts",
+    "autoFields": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-multipart/config/config.default.js",
+    "defaultCharset": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-multipart/config/config.default.js",
+    "defaultParamCharset": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-multipart/config/config.default.js",
+    "fieldNameSize": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-multipart/config/config.default.js",
+    "fieldSize": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-multipart/config/config.default.js",
+    "fields": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-multipart/config/config.default.js",
+    "fileSize": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-multipart/config/config.default.js",
+    "files": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-multipart/config/config.default.js",
+    "fileExtensions": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-multipart/config/config.default.js",
+    "whitelist": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-multipart/config/config.default.js",
+    "allowArrayField": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-multipart/config/config.default.js",
+    "tmpdir": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-multipart/config/config.default.js",
+    "cleanSchedule": {
+      "cron": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-multipart/config/config.default.js",
+      "disable": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-multipart/config/config.default.js"
+    }
+  },
+  "session": {
+    "maxAge": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-session/config/config.default.js",
+    "key": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-session/config/config.default.js",
+    "httpOnly": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-session/config/config.default.js",
+    "encrypt": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-session/config/config.default.js",
+    "logValue": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-session/config/config.default.js"
+  },
+  "helper": {
+    "shtml": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-security/config/config.default.js"
+  },
+  "jsonp": {
+    "limit": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-jsonp/config/config.default.js",
+    "callback": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-jsonp/config/config.default.js",
+    "csrf": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-jsonp/config/config.default.js"
+  },
+  "onerror": {
+    "errorPageUrl": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-onerror/config/config.default.js",
+    "appErrorFilter": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-onerror/config/config.default.js",
+    "templatePath": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-onerror/config/config.default.js"
+  },
+  "i18n": {
+    "defaultLocale": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-i18n/config/config.default.js",
+    "dirs": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-i18n/config/config.default.js",
+    "queryField": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-i18n/config/config.default.js",
+    "cookieField": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-i18n/config/config.default.js",
+    "cookieDomain": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-i18n/config/config.default.js",
+    "cookieMaxAge": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-i18n/config/config.default.js"
+  },
+  "watcher": {
+    "type": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-watcher/config/config.local.js",
+    "eventSources": {
+      "default": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-watcher/config/config.default.js",
+      "development": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-watcher/config/config.default.js"
+    }
+  },
+  "customLogger": {
+    "scheduleLogger": {
+      "consoleLevel": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-schedule/config/config.default.js",
+      "file": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-schedule/config/config.default.js"
+    }
+  },
+  "schedule": {
+    "directory": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-schedule/config/config.default.js"
+  },
+  "development": {
+    "watchDirs": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-development/config/config.default.js",
+    "ignoreDirs": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-development/config/config.default.js",
+    "fastReady": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-development/config/config.default.js",
+    "reloadOnDebug": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-development/config/config.default.js",
+    "overrideDefault": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-development/config/config.default.js",
+    "overrideIgnore": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-development/config/config.default.js"
+  },
+  "logrotator": {
+    "filesRotateByHour": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/config/config.default.js",
+    "hourDelimiter": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/config/config.default.js",
+    "filesRotateBySize": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/config/config.default.js",
+    "maxFileSize": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/config/config.default.js",
+    "maxFiles": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/config/config.default.js",
+    "rotateDuration": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/config/config.default.js",
+    "maxDays": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/config/config.default.js"
+  },
+  "static": {
+    "prefix": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-static/config/config.default.js",
+    "dir": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-static/config/config.default.js",
+    "dynamic": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-static/config/config.default.js",
+    "preload": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-static/config/config.default.js",
+    "buffer": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-static/config/config.default.js",
+    "maxFiles": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-static/config/config.default.js"
+  },
+  "view": {
+    "root": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-view/config/config.default.js",
+    "cache": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-view/config/config.local.js",
+    "defaultExtension": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-view/config/config.default.js",
+    "defaultViewEngine": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-view/config/config.default.js",
+    "mapping": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-view/config/config.default.js"
+  },
+  "env": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+  "name": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+  "cookies": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+  "proxy": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+  "maxIpsCount": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+  "maxProxyCount": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+  "protocolHeaders": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+  "ipHeaders": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+  "hostHeaders": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+  "pkg": {
+    "name": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+    "version": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+    "private": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+    "egg": {
+      "typescript": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+      "declarations": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js"
+    },
+    "scripts": {
+      "dev": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+      "dev:backend": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+      "start": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+      "stop": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+      "lint": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js"
+    },
+    "dependencies": {
+      "@eggjs/tegg": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+      "ali-oss": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+      "bcryptjs": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+      "dotenv": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+      "egg": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+      "egg-cors": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+      "egg-jwt": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+      "egg-scripts": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+      "egg-sequelize": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+      "mysql2": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+      "sequelize": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js"
+    },
+    "devDependencies": {
+      "@types/ali-oss": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+      "@types/bcryptjs": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+      "@types/node": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+      "egg-bin": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+      "egg-ts-helper": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+      "typescript": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js"
+    }
+  },
+  "baseDir": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+  "HOME": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+  "rundir": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+  "dump": {
+    "ignore": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+    "timing": {
+      "slowBootActionMinDuration": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js"
+    }
+  },
+  "confusedConfigurations": {
+    "bodyparser": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+    "notFound": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+    "sitefile": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+    "middlewares": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+    "httpClient": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js"
+  },
+  "notfound": {
+    "pageUrl": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js"
+  },
+  "siteFile": {
+    "/favicon.ico": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+    "cacheControl": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js"
+  },
+  "bodyParser": {
+    "enable": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+    "encoding": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+    "formLimit": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+    "jsonLimit": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+    "textLimit": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+    "strict": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+    "queryString": {
+      "arrayLimit": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+      "depth": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+      "parameterLimit": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js"
+    },
+    "onerror": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js"
+  },
+  "logger": {
+    "dir": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+    "encoding": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+    "env": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+    "level": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+    "consoleLevel": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+    "disableConsoleAfterReady": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+    "outputJSON": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+    "buffer": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+    "appLogName": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+    "coreLogName": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+    "agentLogName": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+    "errorLogName": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+    "coreLogger": {
+      "consoleLevel": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.local.js"
+    },
+    "allowDebugAtProd": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+    "enablePerformanceTimer": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+    "enableFastContextLogger": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js"
+  },
+  "httpclient": {
+    "enableDNSCache": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+    "dnsCacheLookupInterval": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+    "dnsCacheMaxLength": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+    "request": {
+      "timeout": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js"
+    },
+    "httpAgent": {
+      "keepAlive": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+      "freeSocketTimeout": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+      "maxSockets": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+      "maxFreeSockets": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js"
+    },
+    "httpsAgent": {
+      "keepAlive": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+      "freeSocketTimeout": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+      "maxSockets": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+      "maxFreeSockets": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js"
+    },
+    "useHttpClientNext": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js"
+  },
+  "meta": {
+    "enable": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+    "logging": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js"
+  },
+  "coreMiddleware": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+  "workerStartTimeout": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+  "serverTimeout": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+  "cluster": {
+    "listen": {
+      "path": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+      "port": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+      "hostname": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js"
+    }
+  },
+  "clusterClient": {
+    "maxWaitTime": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js",
+    "responseTimeout": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js"
+  },
+  "onClientError": "/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js"
+}

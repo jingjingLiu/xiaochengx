@@ -1,0 +1,33 @@
+<view class="page-hero">
+  <view class="hero-kicker">BRAND ORDER</view>
+  <view class="hero-title">品牌产品下单</view>
+  <view class="hero-subtitle">浏览专属产品，选择单位规格，快速提交订货需求。</view>
+</view>
+
+<view wx:if="{{!bound}}" class="card empty">
+  <view class="empty-icon">未</view>
+  <view class="title">您还未绑定品牌</view>
+  <view class="muted">请先到“我的”页面完成微信登录和手机号授权，系统会自动匹配后台绑定的品牌。</view>
+  <button class="primary-btn action-btn" bindtap="goProfile">去我的页面绑定</button>
+</view>
+
+<view wx:else class="page-section">
+  <scroll-view scroll-x class="category-bar">
+    <view class="category {{!currentCategoryId ? 'active' : ''}}" bindtap="selectCategory" data-id="">全部</view>
+    <view wx:for="{{categories}}" wx:key="id" class="category {{currentCategoryId === item.id ? 'active' : ''}}" bindtap="selectCategory" data-id="{{item.id}}">{{item.name}}</view>
+  </scroll-view>
+
+  <view wx:for="{{products}}" wx:key="id" class="card product" bindtap="openDetail" data-id="{{item.id}}">
+    <image class="product-image" src="{{item.mainImageUrl}}" mode="aspectFill" />
+    <view class="product-info">
+      <view class="name">{{item.name}}</view>
+      <view class="desc">{{item.description}}</view>
+      <view class="product-footer">
+        <text>查看详情</text>
+        <text class="arrow">›</text>
+      </view>
+    </view>
+  </view>
+
+  <view wx:if="{{products.length === 0}}" class="card empty-list">暂无上架产品</view>
+</view>

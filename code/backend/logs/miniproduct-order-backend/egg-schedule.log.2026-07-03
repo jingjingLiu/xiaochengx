@@ -1,0 +1,18 @@
+2026-07-03 22:47:48,596 INFO 8849 [Timer] /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-multipart/app/schedule/clean_tmpdir.js next time will execute after 20531405ms at 2026-07-04 04:30:00.001
+2026-07-03 22:47:48,596 INFO 8849 [Timer] /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-logrotator/app/schedule/clean_log.js next time will execute after 4331404ms at 2026-07-04 00:00:00.000
+2026-07-03 22:47:48,596 INFO 8849 [Timer] /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-logrotator/app/schedule/rotate_by_file.js next time will execute after 4332404ms at 2026-07-04 00:00:01.000
+2026-07-03 22:47:48,371 INFO 8883 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-multipart/app/schedule/clean_tmpdir.js
+2026-07-03 22:47:48,371 INFO 8883 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-logrotator/app/schedule/clean_log.js
+2026-07-03 22:47:48,371 INFO 8883 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-logrotator/app/schedule/rotate_by_file.js
+2026-07-03 22:56:57,490 INFO 19677 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-multipart/app/schedule/clean_tmpdir.js
+2026-07-03 22:56:57,490 INFO 19677 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-logrotator/app/schedule/clean_log.js
+2026-07-03 22:56:57,490 INFO 19677 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-logrotator/app/schedule/rotate_by_file.js
+2026-07-03 22:57:10,909 INFO 19946 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-multipart/app/schedule/clean_tmpdir.js
+2026-07-03 22:57:10,909 INFO 19946 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-logrotator/app/schedule/clean_log.js
+2026-07-03 22:57:10,909 INFO 19946 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-logrotator/app/schedule/rotate_by_file.js
+2026-07-04 00:12:24,457 INFO 19946 [Job#178309514444644214998592911] /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-logrotator/app/schedule/clean_log.js executing by app
+2026-07-04 00:12:24,464 INFO 19946 [Job#1783095144460442141098978331] /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-logrotator/app/schedule/rotate_by_file.js executing by app
+2026-07-04 00:12:24,468 INFO 19946 [Job#178309514444644214998592911] /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-logrotator/app/schedule/clean_log.js execute succeed, used 11ms. 
+2026-07-04 00:12:24,470 INFO 19946 [Job#1783095144460442141098978331] /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-logrotator/app/schedule/rotate_by_file.js execute succeed, used 5ms. 
+2026-07-04 00:12:24,459 INFO 8849 [Timer] /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-logrotator/app/schedule/clean_log.js next time will execute after 85655546ms at 2026-07-05 00:00:00.005
+2026-07-04 00:12:24,461 INFO 8849 [Timer] /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-logrotator/app/schedule/rotate_by_file.js next time will execute after 85656540ms at 2026-07-05 00:00:01.001

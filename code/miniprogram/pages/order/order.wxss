@@ -1,0 +1,39 @@
+.order-hero {
+  margin-bottom: 0;
+}
+
+.section-title {
+  margin-bottom: 10rpx;
+  color: #111827;
+  font-size: 34rpx;
+  font-weight: 800;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 20rpx;
+  padding: 24rpx 0;
+  border-bottom: 1rpx solid #eef0f4;
+}
+
+.row text {
+  width: 150rpx;
+  color: #374151;
+}
+
+.row input {
+  flex: 1;
+  color: #111827;
+}
+
+.submit-card {
+  display: grid;
+  gap: 22rpx;
+}
+
+.quantity-text {
+  color: #111827;
+  font-size: 32rpx;
+  font-weight: 700;
+}

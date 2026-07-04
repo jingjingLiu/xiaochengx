@@ -1,0 +1,61 @@
+page {
+  background: #f3f6fb;
+  color: #172033;
+  font-size: 28rpx;
+  padding-bottom: calc(148rpx + env(safe-area-inset-bottom));
+}
+
+.card {
+  margin: 24rpx;
+  padding: 28rpx;
+  background: #fff;
+  border-radius: 28rpx;
+  box-shadow: 0 16rpx 40rpx rgba(15, 23, 42, 0.08);
+}
+
+.primary-btn {
+  background: linear-gradient(135deg, #1d4ed8, #38bdf8);
+  color: #fff;
+  border-radius: 999rpx;
+  font-weight: 600;
+  box-shadow: 0 12rpx 28rpx rgba(37, 99, 235, 0.24);
+}
+
+.primary-btn::after {
+  border: 0;
+}
+
+.muted {
+  color: #718096;
+  line-height: 1.7;
+}
+
+.page-hero {
+  margin: 24rpx;
+  padding: 40rpx 32rpx;
+  color: #fff;
+  background:
+    radial-gradient(circle at 84% 18%, rgba(255, 255, 255, 0.32), transparent 28%),
+    linear-gradient(135deg, #0f172a, #1d4ed8 58%, #0ea5e9);
+  border-radius: 34rpx;
+  box-shadow: 0 22rpx 50rpx rgba(29, 78, 216, 0.26);
+}
+
+.hero-kicker {
+  margin-bottom: 14rpx;
+  color: #bfdbfe;
+  font-size: 22rpx;
+  letter-spacing: 0.12em;
+}
+
+.hero-title {
+  font-size: 44rpx;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.hero-subtitle {
+  margin-top: 12rpx;
+  color: #dbeafe;
+  line-height: 1.7;
+}

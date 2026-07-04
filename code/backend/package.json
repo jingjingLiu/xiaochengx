@@ -1,0 +1,37 @@
+{
+  "name": "miniproduct-order-backend",
+  "version": "0.1.0",
+  "private": true,
+  "egg": {
+    "typescript": true,
+    "declarations": true
+  },
+  "scripts": {
+    "dev": "egg-bin dev --ts",
+    "dev:backend": "egg-bin dev --ts",
+    "start": "egg-scripts start --title=egg-miniproduct-order",
+    "stop": "egg-scripts stop --title=egg-miniproduct-order",
+    "lint": "eslint . --ext .ts"
+  },
+  "dependencies": {
+    "@eggjs/tegg": "latest",
+    "ali-oss": "^6.23.0",
+    "bcryptjs": "latest",
+    "dotenv": "^17.4.2",
+    "egg": "latest",
+    "egg-cors": "latest",
+    "egg-jwt": "latest",
+    "egg-scripts": "latest",
+    "egg-sequelize": "latest",
+    "mysql2": "latest",
+    "sequelize": "latest"
+  },
+  "devDependencies": {
+    "@types/ali-oss": "^6.23.3",
+    "@types/bcryptjs": "latest",
+    "@types/node": "latest",
+    "egg-bin": "latest",
+    "egg-ts-helper": "latest",
+    "typescript": "latest"
+  }
+}

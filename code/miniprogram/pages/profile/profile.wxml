@@ -1,0 +1,19 @@
+<view class="page-hero profile-hero">
+  <view class="hero-kicker">ACCOUNT</view>
+  <view class="hero-title">我的账号</view>
+  <view class="hero-subtitle">授权手机号后可自动匹配后台绑定品牌。</view>
+</view>
+
+<view class="card profile-card">
+  <view class="avatar">{{bound ? '已' : '未'}}</view>
+  <view class="title">账号状态</view>
+  <view wx:if="{{user}}">
+    <view class="info-line"><text>昵称</text><text>{{user.nickname || '微信用户'}}</text></view>
+    <view class="info-line"><text>绑定状态</text><text class="{{bound ? 'success' : 'warning'}}">{{bound ? '已绑定品牌' : '未绑定品牌'}}</text></view>
+    <view wx:if="{{brand}}" class="info-line"><text>品牌</text><text>{{brand.name}}</text></view>
+  </view>
+  <button class="primary-btn login-phone-btn" open-type="getPhoneNumber" bindgetphonenumber="loginWithPhone">
+    微信登录并获取手机号
+  </button>
+  <button class="ghost-btn" bindtap="refresh">刷新状态</button>
+</view>

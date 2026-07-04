@@ -1,0 +1,72 @@
+2026-07-04 04:29:59,997 INFO 8849 [Timer] /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-multipart/app/schedule/clean_tmpdir.js next time will execute after 86400007ms at 2026-07-05 04:30:00.004
+2026-07-04 04:29:59,998 INFO 19946 [Job#1783110599992596696862865001] /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-multipart/app/schedule/clean_tmpdir.js executing by app
+2026-07-04 04:30:00,017 INFO 19946 [Job#1783110599992596696862865001] /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-multipart/app/schedule/clean_tmpdir.js execute succeed, used 18ms. 
+2026-07-04 10:54:18,594 INFO 69480 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-multipart/app/schedule/clean_tmpdir.js
+2026-07-04 10:54:18,594 INFO 69480 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/app/schedule/clean_log.js
+2026-07-04 10:54:18,594 INFO 69480 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/app/schedule/rotate_by_file.js
+2026-07-04 11:10:11,036 INFO 89172 [Timer] /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-multipart/app/schedule/clean_tmpdir.js next time will execute after 62388965ms at 2026-07-05 04:30:00.001
+2026-07-04 11:10:11,037 INFO 89172 [Timer] /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/app/schedule/clean_log.js next time will execute after 46188964ms at 2026-07-05 00:00:00.001
+2026-07-04 11:10:11,037 INFO 89172 [Timer] /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/app/schedule/rotate_by_file.js next time will execute after 46189963ms at 2026-07-05 00:00:01.000
+2026-07-04 11:10:10,725 INFO 89191 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-multipart/app/schedule/clean_tmpdir.js
+2026-07-04 11:10:10,725 INFO 89191 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/app/schedule/clean_log.js
+2026-07-04 11:10:10,725 INFO 89191 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/app/schedule/rotate_by_file.js
+2026-07-04 12:05:29,068 INFO 54445 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-multipart/app/schedule/clean_tmpdir.js
+2026-07-04 12:05:29,068 INFO 54445 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/app/schedule/clean_log.js
+2026-07-04 12:05:29,068 INFO 54445 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/app/schedule/rotate_by_file.js
+2026-07-04 12:05:29,068 INFO 54446 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-multipart/app/schedule/clean_tmpdir.js
+2026-07-04 12:05:29,068 INFO 54446 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/app/schedule/clean_log.js
+2026-07-04 12:05:29,068 INFO 54446 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/app/schedule/rotate_by_file.js
+2026-07-04 13:14:16,907 INFO 37125 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-multipart/app/schedule/clean_tmpdir.js
+2026-07-04 13:14:16,907 INFO 37125 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/app/schedule/clean_log.js
+2026-07-04 13:14:16,907 INFO 37125 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/app/schedule/rotate_by_file.js
+2026-07-04 13:14:16,909 INFO 37124 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-multipart/app/schedule/clean_tmpdir.js
+2026-07-04 13:14:16,909 INFO 37124 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/app/schedule/clean_log.js
+2026-07-04 13:14:16,909 INFO 37124 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/app/schedule/rotate_by_file.js
+2026-07-04 13:20:05,250 INFO 44134 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-multipart/app/schedule/clean_tmpdir.js
+2026-07-04 13:20:05,250 INFO 44134 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/app/schedule/clean_log.js
+2026-07-04 13:20:05,250 INFO 44134 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/app/schedule/rotate_by_file.js
+2026-07-04 13:20:05,251 INFO 44133 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-multipart/app/schedule/clean_tmpdir.js
+2026-07-04 13:20:05,251 INFO 44133 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/app/schedule/clean_log.js
+2026-07-04 13:20:05,251 INFO 44133 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/app/schedule/rotate_by_file.js
+2026-07-04 13:20:14,545 INFO 44328 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-multipart/app/schedule/clean_tmpdir.js
+2026-07-04 13:20:14,545 INFO 44328 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/app/schedule/clean_log.js
+2026-07-04 13:20:14,545 INFO 44328 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/app/schedule/rotate_by_file.js
+2026-07-04 13:20:14,433 INFO 44327 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-multipart/app/schedule/clean_tmpdir.js
+2026-07-04 13:20:14,433 INFO 44327 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/app/schedule/clean_log.js
+2026-07-04 13:20:14,433 INFO 44327 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/app/schedule/rotate_by_file.js
+2026-07-04 14:01:37,964 INFO 94208 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-multipart/app/schedule/clean_tmpdir.js
+2026-07-04 14:01:37,964 INFO 94208 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/app/schedule/clean_log.js
+2026-07-04 14:01:37,964 INFO 94208 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/app/schedule/rotate_by_file.js
+2026-07-04 14:01:37,965 INFO 94207 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-multipart/app/schedule/clean_tmpdir.js
+2026-07-04 14:01:37,965 INFO 94207 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/app/schedule/clean_log.js
+2026-07-04 14:01:37,965 INFO 94207 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/app/schedule/rotate_by_file.js
+2026-07-04 14:02:06,228 INFO 94791 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-multipart/app/schedule/clean_tmpdir.js
+2026-07-04 14:02:06,228 INFO 94791 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/app/schedule/clean_log.js
+2026-07-04 14:02:06,228 INFO 94791 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/app/schedule/rotate_by_file.js
+2026-07-04 14:02:06,228 INFO 94792 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-multipart/app/schedule/clean_tmpdir.js
+2026-07-04 14:02:06,228 INFO 94792 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/app/schedule/clean_log.js
+2026-07-04 14:02:06,228 INFO 94792 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/app/schedule/rotate_by_file.js
+2026-07-04 14:15:25,436 INFO 10885 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-multipart/app/schedule/clean_tmpdir.js
+2026-07-04 14:15:25,436 INFO 10885 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/app/schedule/clean_log.js
+2026-07-04 14:15:25,436 INFO 10885 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/app/schedule/rotate_by_file.js
+2026-07-04 14:15:25,436 INFO 10886 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-multipart/app/schedule/clean_tmpdir.js
+2026-07-04 14:15:25,436 INFO 10886 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/app/schedule/clean_log.js
+2026-07-04 14:15:25,436 INFO 10886 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/app/schedule/rotate_by_file.js
+2026-07-04 14:15:36,137 INFO 11114 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-multipart/app/schedule/clean_tmpdir.js
+2026-07-04 14:15:36,137 INFO 11114 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/app/schedule/clean_log.js
+2026-07-04 14:15:36,137 INFO 11114 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/app/schedule/rotate_by_file.js
+2026-07-04 14:15:36,103 INFO 11115 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-multipart/app/schedule/clean_tmpdir.js
+2026-07-04 14:15:36,103 INFO 11115 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/app/schedule/clean_log.js
+2026-07-04 14:15:36,103 INFO 11115 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/app/schedule/rotate_by_file.js
+2026-07-04 14:46:07,290 INFO 47074 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-multipart/app/schedule/clean_tmpdir.js
+2026-07-04 14:46:07,290 INFO 47074 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/app/schedule/clean_log.js
+2026-07-04 14:46:07,290 INFO 47074 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/app/schedule/rotate_by_file.js
+2026-07-04 14:46:07,290 INFO 47073 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-multipart/app/schedule/clean_tmpdir.js
+2026-07-04 14:46:07,290 INFO 47073 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/app/schedule/clean_log.js
+2026-07-04 14:46:07,290 INFO 47073 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/app/schedule/rotate_by_file.js
+2026-07-04 23:14:11,241 INFO 55007 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-multipart/app/schedule/clean_tmpdir.js
+2026-07-04 23:14:11,241 INFO 55007 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/app/schedule/clean_log.js
+2026-07-04 23:14:11,241 INFO 55007 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/app/schedule/rotate_by_file.js
+2026-07-04 23:14:11,234 INFO 55006 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-multipart/app/schedule/clean_tmpdir.js
+2026-07-04 23:14:11,234 INFO 55006 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/app/schedule/clean_log.js
+2026-07-04 23:14:11,234 INFO 55006 [egg-schedule]: register schedule /Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator/app/schedule/rotate_by_file.js

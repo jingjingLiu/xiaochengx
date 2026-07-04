@@ -1,0 +1,28 @@
+<view class="page-hero">
+  <view class="hero-kicker">MY ORDERS</view>
+  <view class="hero-title">我的订单</view>
+  <view class="hero-subtitle">查看历史订货记录和处理状态。</view>
+</view>
+
+<view wx:for="{{orders}}" wx:key="id" class="card order-card" bindtap="openOrder" data-id="{{item.id}}">
+  <view class="order-head">
+    <view>
+      <view class="order-no">{{item.orderNo}}</view>
+      <view class="muted">{{item.createdAt}}</view>
+    </view>
+    <view class="status {{item.status === 'processed' ? 'done' : ''}}">{{item.status === 'processed' ? '已处理' : '待处理'}}</view>
+  </view>
+  <view class="order-amount">¥{{item.totalAmount / 100}}</view>
+</view>
+
+<view wx:if="{{orders.length === 0}}" class="card empty-order">暂无订单</view>
+
+<view wx:if="{{selectedOrder}}" class="card detail-card">
+  <view class="title">订单详情</view>
+  <view class="muted">{{selectedOrder.orderNo}}</view>
+  <view wx:for="{{selectedOrder.items}}" wx:key="id" class="line">
+    <text>{{item.skuName}} x {{item.quantity}}</text>
+    <text>{{item.price / 100}} 元</text>
+  </view>
+  <view class="muted">收货地址：{{selectedOrder.address.province}}{{selectedOrder.address.city}}{{selectedOrder.address.district}}{{selectedOrder.address.detailAddress}}</view>
+</view>

@@ -1,0 +1,318 @@
+2026-07-03 22:41:42,429 WARN 99319 Sequelize Error: Access denied for user 'app'@'localhost' (using password: YES), sleep 1 seconds to retry...
+2026-07-03 22:41:42,025 INFO 99319 [egg:logger] init all loggers with options: {"dir":"/Users/liujingjing/ljj/work/xiaochengx/code/backend/logs/miniproduct-order-backend","encoding":"utf8","env":"local","level":"INFO","consoleLevel":"INFO","disableConsoleAfterReady":false,"outputJSON":false,"buffer":true,"appLogName":"miniproduct-order-backend-web.log","coreLogName":"egg-web.log","agentLogName":"egg-agent.log","errorLogName":"common-error.log","coreLogger":{"consoleLevel":"WARN"},"allowDebugAtProd":false,"enablePerformanceTimer":false,"enableFastContextLogger":false,"type":"agent","localStorage":{"enabled":false}}
+2026-07-03 22:41:42,336 INFO 99319 [egg:core] dump config after load, 151ms
+2026-07-03 22:41:42,352 INFO 99319 [egg-watcher] Start watching: ["/Users/liujingjing/ljj/work/xiaochengx/code/backend/app","/Users/liujingjing/ljj/work/xiaochengx/code/backend/config","/Users/liujingjing/ljj/work/xiaochengx/code/backend/mocks","/Users/liujingjing/ljj/work/xiaochengx/code/backend/mocks_proxy","/Users/liujingjing/ljj/work/xiaochengx/code/backend/app.js"]
+2026-07-03 22:41:42,352 INFO 99319 [egg-watcher] Start watching: "/Users/liujingjing/ljj/work/xiaochengx/code/backend/app"
+2026-07-03 22:41:42,352 INFO 99319 [egg-watcher] Start watching: "/Users/liujingjing/ljj/work/xiaochengx/code/backend/config"
+2026-07-03 22:41:42,352 INFO 99319 [egg-watcher] Start watching: "/Users/liujingjing/ljj/work/xiaochengx/code/backend/mocks"
+2026-07-03 22:41:42,352 INFO 99319 [egg-watcher] Start watching: "/Users/liujingjing/ljj/work/xiaochengx/code/backend/mocks_proxy"
+2026-07-03 22:41:42,352 INFO 99319 [egg-watcher] Start watching: "/Users/liujingjing/ljj/work/xiaochengx/code/backend/app.js"
+2026-07-03 22:41:42,353 INFO 99319 [egg-watcher:agent] watcher start success
+2026-07-03 22:41:43,438 WARN 99319 Sequelize Error: Access denied for user 'app'@'localhost' (using password: YES), sleep 1 seconds to retry...
+2026-07-03 22:41:44,443 WARN 99319 Sequelize Error: Access denied for user 'app'@'localhost' (using password: YES), sleep 1 seconds to retry...
+2026-07-03 22:41:45,456 ERROR 99319 nodejs.SequelizeAccessDeniedError: Access denied for user 'app'@'localhost' (using password: YES)
+    at ConnectionManager.connect (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/sequelize/src/dialects/mysql/connection-manager.js:118:17)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async ConnectionManager._connect (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/sequelize/src/dialects/abstract/connection-manager.js:332:24)
+    at async /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/sequelize/src/dialects/abstract/connection-manager.js:250:32
+    at async ConnectionManager.getConnection (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/sequelize/src/dialects/abstract/connection-manager.js:280:7)
+    at async /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/sequelize/src/sequelize.js:638:26
+    at async Sequelize.authenticate (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/sequelize/src/sequelize.js:972:5)
+    at async authenticate (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-sequelize/lib/loader.js:134:7)
+    at async authenticate (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-sequelize/lib/loader.js:142:7)
+    at async authenticate (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-sequelize/lib/loader.js:142:7)
+name: "SequelizeAccessDeniedError"
+parent: {"code":"ER_ACCESS_DENIED_ERROR","errno":1045,"sqlState":"28000","sqlMessage":"Access denied for user 'app'@'localhost' (using password: YES)"}
+original: {"code":"ER_ACCESS_DENIED_ERROR","errno":1045,"sqlState":"28000","sqlMessage":"Access denied for user 'app'@'localhost' (using password: YES)"}
+pid: 99319
+hostname: liujingjingdeMac-mini.local
+
+2026-07-03 22:41:45,458 INFO 99319 egg start timeline:
+▇▇ [229ms] - #0 Process Start
+  ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ [4060ms] - #1 Application Start
+  ▇▇▇▇▇▇ [556ms] - #2 Load Plugin
+         ▇ [27ms] - #3 Load Config
+         ▇ [23ms] - #4 Require(0) config/config.default.ts
+         ▇ [0ms] - #5 Require(1) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-session/config/config.default.js
+         ▇ [0ms] - #6 Require(2) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-security/config/config.default.js
+         ▇ [0ms] - #7 Require(3) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-jsonp/config/config.default.js
+         ▇ [1ms] - #8 Require(4) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-onerror/config/config.default.js
+         ▇ [0ms] - #9 Require(5) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-i18n/config/config.default.js
+         ▇ [0ms] - #10 Require(6) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-watcher/config/config.default.js
+         ▇ [0ms] - #11 Require(7) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-schedule/config/config.default.js
+         ▇ [0ms] - #12 Require(8) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-multipart/config/config.default.js
+         ▇ [0ms] - #13 Require(9) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-development/config/config.default.js
+         ▇ [0ms] - #14 Require(10) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-logrotator/config/config.default.js
+         ▇ [0ms] - #15 Require(11) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-static/config/config.default.js
+         ▇ [0ms] - #16 Require(12) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-view/config/config.default.js
+         ▇ [0ms] - #17 Require(13) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-cors/config/config.default.js
+         ▇ [0ms] - #18 Require(14) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-jwt/config/config.default.js
+         ▇ [0ms] - #19 Require(15) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-sequelize/config/config.default.js
+         ▇ [0ms] - #20 Require(16) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js
+         ▇ [0ms] - #21 Require(17) config/config.default.ts
+         ▇ [0ms] - #22 Require(18) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-security/config/config.local.js
+         ▇ [0ms] - #23 Require(19) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-watcher/config/config.local.js
+         ▇ [0ms] - #24 Require(20) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-view/config/config.local.js
+         ▇ [0ms] - #25 Require(21) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.local.js
+         ▇ [18ms] - #26 Load extend/agent.js
+         ▇ [0ms] - #27 Require(22) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-security/app/extend/agent.js
+         ▇ [16ms] - #28 Require(23) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-schedule/app/extend/agent.js
+         ▇ [0ms] - #29 Require(24) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-logrotator/app/extend/agent.js
+         ▇ [15ms] - #30 Load extend/context.js
+         ▇ [3ms] - #31 Require(25) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-security/app/extend/context.js
+         ▇ [1ms] - #32 Require(26) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-jsonp/app/extend/context.js
+         ▇ [0ms] - #33 Require(27) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-i18n/app/extend/context.js
+         ▇ [6ms] - #34 Require(28) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-multipart/app/extend/context.js
+         ▇ [0ms] - #35 Require(29) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-view/app/extend/context.js
+         ▇ [1ms] - #36 Require(30) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/app/extend/context.js
+         ▇ [3ms] - #37 Require(31) app/extend/context.ts
+         ▇ [6ms] - #38 Load agent.js
+         ▇ [0ms] - #39 Require(32) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-security/agent.js
+         ▇ [0ms] - #40 Require(33) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-onerror/agent.js
+         ▇ [2ms] - #41 Require(34) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-watcher/agent.js
+         ▇ [1ms] - #42 Require(35) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-schedule/agent.js
+         ▇ [3ms] - #43 Require(36) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-development/agent.js
+         ▇ [0ms] - #44 Require(37) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-logrotator/agent.js
+         ▇ [0ms] - #45 Require(38) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-sequelize/agent.js
+         ▇ [0ms] - #46 Require(39) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/agent.js
+          ▇▇▇ [327ms] - #47 Before Start in /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-watcher/lib/init.js:15:14
+          ▇▇▇ [321ms] - #48 Before Start in /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-schedule/agent.js:12:9
+          ▇▇▇ [327ms] - #49 Before Start in /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-development/agent.js:9:9
+           ▇ [45ms] - #50 Load "Symbol(model)" to Application
+           ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ [3266ms] - #51 Before Start in /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-sequelize/lib/loader.js:39:7
+2026-07-03 22:41:45,459 INFO 99319 [egg:core] dump config after ready, 2ms
+2026-07-03 22:41:54,393 WARN 99766 Sequelize Error: Access denied for user 'app'@'localhost' (using password: YES), sleep 1 seconds to retry...
+2026-07-03 22:41:54,205 INFO 99766 [egg:logger] init all loggers with options: {"dir":"/Users/liujingjing/ljj/work/xiaochengx/code/backend/logs/miniproduct-order-backend","encoding":"utf8","env":"local","level":"INFO","consoleLevel":"INFO","disableConsoleAfterReady":false,"outputJSON":false,"buffer":true,"appLogName":"miniproduct-order-backend-web.log","coreLogName":"egg-web.log","agentLogName":"egg-agent.log","errorLogName":"common-error.log","coreLogger":{"consoleLevel":"WARN"},"allowDebugAtProd":false,"enablePerformanceTimer":false,"enableFastContextLogger":false,"type":"agent","localStorage":{"enabled":false}}
+2026-07-03 22:41:54,366 INFO 99766 [egg:core] dump config after load, 2ms
+2026-07-03 22:41:54,381 INFO 99766 [egg-watcher] Start watching: ["/Users/liujingjing/ljj/work/xiaochengx/code/backend/app","/Users/liujingjing/ljj/work/xiaochengx/code/backend/config","/Users/liujingjing/ljj/work/xiaochengx/code/backend/mocks","/Users/liujingjing/ljj/work/xiaochengx/code/backend/mocks_proxy","/Users/liujingjing/ljj/work/xiaochengx/code/backend/app.js"]
+2026-07-03 22:41:54,381 INFO 99766 [egg-watcher] Start watching: "/Users/liujingjing/ljj/work/xiaochengx/code/backend/app"
+2026-07-03 22:41:54,382 INFO 99766 [egg-watcher] Start watching: "/Users/liujingjing/ljj/work/xiaochengx/code/backend/config"
+2026-07-03 22:41:54,382 INFO 99766 [egg-watcher] Start watching: "/Users/liujingjing/ljj/work/xiaochengx/code/backend/mocks"
+2026-07-03 22:41:54,382 INFO 99766 [egg-watcher] Start watching: "/Users/liujingjing/ljj/work/xiaochengx/code/backend/mocks_proxy"
+2026-07-03 22:41:54,382 INFO 99766 [egg-watcher] Start watching: "/Users/liujingjing/ljj/work/xiaochengx/code/backend/app.js"
+2026-07-03 22:41:54,382 INFO 99766 [egg-watcher:agent] watcher start success
+2026-07-03 22:41:55,401 WARN 99766 Sequelize Error: Access denied for user 'app'@'localhost' (using password: YES), sleep 1 seconds to retry...
+2026-07-03 22:41:56,407 WARN 99766 Sequelize Error: Access denied for user 'app'@'localhost' (using password: YES), sleep 1 seconds to retry...
+2026-07-03 22:41:57,422 ERROR 99766 nodejs.SequelizeAccessDeniedError: Access denied for user 'app'@'localhost' (using password: YES)
+    at ConnectionManager.connect (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/sequelize/src/dialects/mysql/connection-manager.js:118:17)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async ConnectionManager._connect (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/sequelize/src/dialects/abstract/connection-manager.js:332:24)
+    at async /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/sequelize/src/dialects/abstract/connection-manager.js:250:32
+    at async ConnectionManager.getConnection (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/sequelize/src/dialects/abstract/connection-manager.js:280:7)
+    at async /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/sequelize/src/sequelize.js:638:26
+    at async Sequelize.authenticate (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/sequelize/src/sequelize.js:972:5)
+    at async authenticate (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-sequelize/lib/loader.js:134:7)
+    at async authenticate (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-sequelize/lib/loader.js:142:7)
+    at async authenticate (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-sequelize/lib/loader.js:142:7)
+name: "SequelizeAccessDeniedError"
+parent: {"code":"ER_ACCESS_DENIED_ERROR","errno":1045,"sqlState":"28000","sqlMessage":"Access denied for user 'app'@'localhost' (using password: YES)"}
+original: {"code":"ER_ACCESS_DENIED_ERROR","errno":1045,"sqlState":"28000","sqlMessage":"Access denied for user 'app'@'localhost' (using password: YES)"}
+pid: 99766
+hostname: liujingjingdeMac-mini.local
+
+2026-07-03 22:41:57,425 INFO 99766 egg start timeline:
+▇▇ [217ms] - #0 Process Start
+  ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ [3884ms] - #1 Application Start
+  ▇▇▇▇▇▇▇ [592ms] - #2 Load Plugin
+         ▇ [29ms] - #3 Load Config
+         ▇ [25ms] - #4 Require(0) config/config.default.ts
+          ▇ [0ms] - #5 Require(1) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-session/config/config.default.js
+          ▇ [1ms] - #6 Require(2) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-security/config/config.default.js
+          ▇ [0ms] - #7 Require(3) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-jsonp/config/config.default.js
+          ▇ [0ms] - #8 Require(4) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-onerror/config/config.default.js
+          ▇ [0ms] - #9 Require(5) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-i18n/config/config.default.js
+          ▇ [0ms] - #10 Require(6) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-watcher/config/config.default.js
+          ▇ [0ms] - #11 Require(7) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-schedule/config/config.default.js
+          ▇ [1ms] - #12 Require(8) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-multipart/config/config.default.js
+          ▇ [0ms] - #13 Require(9) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-development/config/config.default.js
+          ▇ [0ms] - #14 Require(10) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-logrotator/config/config.default.js
+          ▇ [0ms] - #15 Require(11) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-static/config/config.default.js
+          ▇ [0ms] - #16 Require(12) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-view/config/config.default.js
+          ▇ [0ms] - #17 Require(13) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-cors/config/config.default.js
+          ▇ [0ms] - #18 Require(14) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-jwt/config/config.default.js
+          ▇ [0ms] - #19 Require(15) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-sequelize/config/config.default.js
+          ▇ [1ms] - #20 Require(16) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js
+          ▇ [0ms] - #21 Require(17) config/config.default.ts
+          ▇ [0ms] - #22 Require(18) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-security/config/config.local.js
+          ▇ [0ms] - #23 Require(19) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-watcher/config/config.local.js
+          ▇ [0ms] - #24 Require(20) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-view/config/config.local.js
+          ▇ [0ms] - #25 Require(21) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.local.js
+          ▇ [19ms] - #26 Load extend/agent.js
+          ▇ [1ms] - #27 Require(22) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-security/app/extend/agent.js
+          ▇ [17ms] - #28 Require(23) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-schedule/app/extend/agent.js
+          ▇ [1ms] - #29 Require(24) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-logrotator/app/extend/agent.js
+          ▇ [15ms] - #30 Load extend/context.js
+          ▇ [3ms] - #31 Require(25) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-security/app/extend/context.js
+          ▇ [1ms] - #32 Require(26) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-jsonp/app/extend/context.js
+          ▇ [1ms] - #33 Require(27) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-i18n/app/extend/context.js
+          ▇ [5ms] - #34 Require(28) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-multipart/app/extend/context.js
+          ▇ [0ms] - #35 Require(29) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-view/app/extend/context.js
+          ▇ [1ms] - #36 Require(30) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/app/extend/context.js
+          ▇ [4ms] - #37 Require(31) app/extend/context.ts
+          ▇ [6ms] - #38 Load agent.js
+          ▇ [0ms] - #39 Require(32) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-security/agent.js
+          ▇ [0ms] - #40 Require(33) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-onerror/agent.js
+          ▇ [1ms] - #41 Require(34) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-watcher/agent.js
+          ▇ [1ms] - #42 Require(35) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-schedule/agent.js
+          ▇ [2ms] - #43 Require(36) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-development/agent.js
+          ▇ [0ms] - #44 Require(37) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-logrotator/agent.js
+          ▇ [0ms] - #45 Require(38) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-sequelize/agent.js
+          ▇ [1ms] - #46 Require(39) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/agent.js
+          ▇▇ [176ms] - #47 Before Start in /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-watcher/lib/init.js:15:14
+          ▇▇ [171ms] - #48 Before Start in /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-schedule/agent.js:12:9
+          ▇▇ [183ms] - #49 Before Start in /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-development/agent.js:9:9
+            ▇ [40ms] - #50 Load "Symbol(model)" to Application
+            ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ [3050ms] - #51 Before Start in /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-sequelize/lib/loader.js:39:7
+2026-07-03 22:41:57,426 INFO 99766 [egg:core] dump config after ready, 3ms
+2026-07-03 22:42:22,904 WARN 982 Sequelize Error: Access denied for user 'app'@'localhost' (using password: YES), sleep 1 seconds to retry...
+2026-07-03 22:42:22,728 INFO 982 [egg:logger] init all loggers with options: {"dir":"/Users/liujingjing/ljj/work/xiaochengx/code/backend/logs/miniproduct-order-backend","encoding":"utf8","env":"local","level":"INFO","consoleLevel":"INFO","disableConsoleAfterReady":false,"outputJSON":false,"buffer":true,"appLogName":"miniproduct-order-backend-web.log","coreLogName":"egg-web.log","agentLogName":"egg-agent.log","errorLogName":"common-error.log","coreLogger":{"consoleLevel":"WARN"},"allowDebugAtProd":false,"enablePerformanceTimer":false,"enableFastContextLogger":false,"type":"agent","localStorage":{"enabled":false}}
+2026-07-03 22:42:22,877 INFO 982 [egg:core] dump config after load, 2ms
+2026-07-03 22:42:22,893 INFO 982 [egg-watcher] Start watching: ["/Users/liujingjing/ljj/work/xiaochengx/code/backend/app","/Users/liujingjing/ljj/work/xiaochengx/code/backend/config","/Users/liujingjing/ljj/work/xiaochengx/code/backend/mocks","/Users/liujingjing/ljj/work/xiaochengx/code/backend/mocks_proxy","/Users/liujingjing/ljj/work/xiaochengx/code/backend/app.js"]
+2026-07-03 22:42:22,893 INFO 982 [egg-watcher] Start watching: "/Users/liujingjing/ljj/work/xiaochengx/code/backend/app"
+2026-07-03 22:42:22,893 INFO 982 [egg-watcher] Start watching: "/Users/liujingjing/ljj/work/xiaochengx/code/backend/config"
+2026-07-03 22:42:22,893 INFO 982 [egg-watcher] Start watching: "/Users/liujingjing/ljj/work/xiaochengx/code/backend/mocks"
+2026-07-03 22:42:22,893 INFO 982 [egg-watcher] Start watching: "/Users/liujingjing/ljj/work/xiaochengx/code/backend/mocks_proxy"
+2026-07-03 22:42:22,893 INFO 982 [egg-watcher] Start watching: "/Users/liujingjing/ljj/work/xiaochengx/code/backend/app.js"
+2026-07-03 22:42:22,893 INFO 982 [egg-watcher:agent] watcher start success
+2026-07-03 22:42:23,917 WARN 982 Sequelize Error: Access denied for user 'app'@'localhost' (using password: YES), sleep 1 seconds to retry...
+2026-07-03 22:42:24,925 WARN 982 Sequelize Error: Access denied for user 'app'@'localhost' (using password: YES), sleep 1 seconds to retry...
+2026-07-03 22:42:25,948 ERROR 982 nodejs.SequelizeAccessDeniedError: Access denied for user 'app'@'localhost' (using password: YES)
+    at ConnectionManager.connect (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/sequelize/src/dialects/mysql/connection-manager.js:118:17)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async ConnectionManager._connect (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/sequelize/src/dialects/abstract/connection-manager.js:332:24)
+    at async /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/sequelize/src/dialects/abstract/connection-manager.js:250:32
+    at async ConnectionManager.getConnection (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/sequelize/src/dialects/abstract/connection-manager.js:280:7)
+    at async /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/sequelize/src/sequelize.js:638:26
+    at async Sequelize.authenticate (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/sequelize/src/sequelize.js:972:5)
+    at async authenticate (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-sequelize/lib/loader.js:134:7)
+    at async authenticate (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-sequelize/lib/loader.js:142:7)
+    at async authenticate (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-sequelize/lib/loader.js:142:7)
+name: "SequelizeAccessDeniedError"
+parent: {"code":"ER_ACCESS_DENIED_ERROR","errno":1045,"sqlState":"28000","sqlMessage":"Access denied for user 'app'@'localhost' (using password: YES)"}
+original: {"code":"ER_ACCESS_DENIED_ERROR","errno":1045,"sqlState":"28000","sqlMessage":"Access denied for user 'app'@'localhost' (using password: YES)"}
+pid: 982
+hostname: liujingjingdeMac-mini.local
+
+2026-07-03 22:42:25,952 INFO 982 egg start timeline:
+▇▇ [218ms] - #0 Process Start
+  ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ [3806ms] - #1 Application Start
+  ▇▇▇▇▇▇ [519ms] - #2 Load Plugin
+         ▇ [23ms] - #3 Load Config
+         ▇ [19ms] - #4 Require(0) config/config.default.ts
+         ▇ [0ms] - #5 Require(1) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-session/config/config.default.js
+         ▇ [0ms] - #6 Require(2) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-security/config/config.default.js
+         ▇ [1ms] - #7 Require(3) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-jsonp/config/config.default.js
+         ▇ [0ms] - #8 Require(4) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-onerror/config/config.default.js
+         ▇ [0ms] - #9 Require(5) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-i18n/config/config.default.js
+         ▇ [0ms] - #10 Require(6) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-watcher/config/config.default.js
+         ▇ [0ms] - #11 Require(7) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-schedule/config/config.default.js
+         ▇ [0ms] - #12 Require(8) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-multipart/config/config.default.js
+         ▇ [0ms] - #13 Require(9) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-development/config/config.default.js
+         ▇ [0ms] - #14 Require(10) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-logrotator/config/config.default.js
+         ▇ [0ms] - #15 Require(11) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-static/config/config.default.js
+         ▇ [0ms] - #16 Require(12) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-view/config/config.default.js
+         ▇ [0ms] - #17 Require(13) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-cors/config/config.default.js
+         ▇ [0ms] - #18 Require(14) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-jwt/config/config.default.js
+         ▇ [0ms] - #19 Require(15) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-sequelize/config/config.default.js
+         ▇ [0ms] - #20 Require(16) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js
+         ▇ [0ms] - #21 Require(17) config/config.default.ts
+         ▇ [0ms] - #22 Require(18) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-security/config/config.local.js
+         ▇ [0ms] - #23 Require(19) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-watcher/config/config.local.js
+         ▇ [0ms] - #24 Require(20) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-view/config/config.local.js
+         ▇ [0ms] - #25 Require(21) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.local.js
+         ▇ [17ms] - #26 Load extend/agent.js
+         ▇ [0ms] - #27 Require(22) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-security/app/extend/agent.js
+         ▇ [15ms] - #28 Require(23) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-schedule/app/extend/agent.js
+         ▇ [0ms] - #29 Require(24) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-logrotator/app/extend/agent.js
+         ▇ [14ms] - #30 Load extend/context.js
+         ▇ [3ms] - #31 Require(25) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-security/app/extend/context.js
+         ▇ [1ms] - #32 Require(26) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-jsonp/app/extend/context.js
+         ▇ [0ms] - #33 Require(27) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-i18n/app/extend/context.js
+         ▇ [5ms] - #34 Require(28) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-multipart/app/extend/context.js
+         ▇ [0ms] - #35 Require(29) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-view/app/extend/context.js
+         ▇ [0ms] - #36 Require(30) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/app/extend/context.js
+         ▇ [4ms] - #37 Require(31) app/extend/context.ts
+         ▇ [8ms] - #38 Load agent.js
+         ▇ [0ms] - #39 Require(32) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-security/agent.js
+         ▇ [1ms] - #40 Require(33) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-onerror/agent.js
+         ▇ [3ms] - #41 Require(34) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-watcher/agent.js
+         ▇ [0ms] - #42 Require(35) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-schedule/agent.js
+         ▇ [3ms] - #43 Require(36) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-development/agent.js
+         ▇ [0ms] - #44 Require(37) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-logrotator/agent.js
+         ▇ [0ms] - #45 Require(38) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-sequelize/agent.js
+         ▇ [0ms] - #46 Require(39) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/agent.js
+         ▇▇ [165ms] - #47 Before Start in /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-watcher/lib/init.js:15:14
+         ▇ [158ms] - #48 Before Start in /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-schedule/agent.js:12:9
+          ▇▇ [170ms] - #49 Before Start in /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-development/agent.js:9:9
+           ▇ [31ms] - #50 Load "Symbol(model)" to Application
+           ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ [3060ms] - #51 Before Start in /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-sequelize/lib/loader.js:39:7
+2026-07-03 22:42:25,952 INFO 982 [egg:core] dump config after ready, 3ms
+2026-07-03 22:47:47,416 INFO 8849 [egg-sequelize](1ms) Executed (default): SELECT 1+1 AS result
+2026-07-03 22:47:47,219 INFO 8849 [egg:logger] init all loggers with options: {"dir":"/Users/liujingjing/ljj/work/xiaochengx/code/backend/logs/miniproduct-order-backend","encoding":"utf8","env":"local","level":"INFO","consoleLevel":"INFO","disableConsoleAfterReady":false,"outputJSON":false,"buffer":true,"appLogName":"miniproduct-order-backend-web.log","coreLogName":"egg-web.log","agentLogName":"egg-agent.log","errorLogName":"common-error.log","coreLogger":{"consoleLevel":"WARN"},"allowDebugAtProd":false,"enablePerformanceTimer":false,"enableFastContextLogger":false,"type":"agent","localStorage":{"enabled":false}}
+2026-07-03 22:47:47,378 INFO 8849 [egg:core] dump config after load, 4ms
+2026-07-03 22:47:47,394 INFO 8849 [egg-watcher] Start watching: ["/Users/liujingjing/ljj/work/xiaochengx/code/backend/app","/Users/liujingjing/ljj/work/xiaochengx/code/backend/config","/Users/liujingjing/ljj/work/xiaochengx/code/backend/mocks","/Users/liujingjing/ljj/work/xiaochengx/code/backend/mocks_proxy","/Users/liujingjing/ljj/work/xiaochengx/code/backend/app.js"]
+2026-07-03 22:47:47,394 INFO 8849 [egg-watcher] Start watching: "/Users/liujingjing/ljj/work/xiaochengx/code/backend/app"
+2026-07-03 22:47:47,394 INFO 8849 [egg-watcher] Start watching: "/Users/liujingjing/ljj/work/xiaochengx/code/backend/config"
+2026-07-03 22:47:47,394 INFO 8849 [egg-watcher] Start watching: "/Users/liujingjing/ljj/work/xiaochengx/code/backend/mocks"
+2026-07-03 22:47:47,394 INFO 8849 [egg-watcher] Start watching: "/Users/liujingjing/ljj/work/xiaochengx/code/backend/mocks_proxy"
+2026-07-03 22:47:47,394 INFO 8849 [egg-watcher] Start watching: "/Users/liujingjing/ljj/work/xiaochengx/code/backend/app.js"
+2026-07-03 22:47:47,394 INFO 8849 [egg-watcher:agent] watcher start success
+2026-07-03 22:47:47,418 INFO 8849 egg start timeline:
+▇▇▇▇▇▇▇▇▇ [206ms] - #0 Process Start
+         ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ [830ms] - #1 Application Start
+          ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ [553ms] - #2 Load Plugin
+                                    ▇ [27ms] - #3 Load Config
+                                    ▇ [23ms] - #4 Require(0) config/config.default.ts
+                                     ▇ [0ms] - #5 Require(1) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-session/config/config.default.js
+                                     ▇ [0ms] - #6 Require(2) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-security/config/config.default.js
+                                     ▇ [0ms] - #7 Require(3) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-jsonp/config/config.default.js
+                                     ▇ [0ms] - #8 Require(4) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-onerror/config/config.default.js
+                                     ▇ [0ms] - #9 Require(5) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-i18n/config/config.default.js
+                                     ▇ [0ms] - #10 Require(6) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-watcher/config/config.default.js
+                                     ▇ [0ms] - #11 Require(7) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-schedule/config/config.default.js
+                                     ▇ [0ms] - #12 Require(8) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-multipart/config/config.default.js
+                                     ▇ [0ms] - #13 Require(9) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-development/config/config.default.js
+                                     ▇ [0ms] - #14 Require(10) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-logrotator/config/config.default.js
+                                     ▇ [0ms] - #15 Require(11) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-static/config/config.default.js
+                                     ▇ [0ms] - #16 Require(12) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-view/config/config.default.js
+                                      ▇ [0ms] - #17 Require(13) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-cors/config/config.default.js
+                                      ▇ [0ms] - #18 Require(14) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-jwt/config/config.default.js
+                                      ▇ [0ms] - #19 Require(15) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-sequelize/config/config.default.js
+                                      ▇ [0ms] - #20 Require(16) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.default.js
+                                      ▇ [0ms] - #21 Require(17) config/config.default.ts
+                                      ▇ [0ms] - #22 Require(18) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-security/config/config.local.js
+                                      ▇ [0ms] - #23 Require(19) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-watcher/config/config.local.js
+                                      ▇ [0ms] - #24 Require(20) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-view/config/config.local.js
+                                      ▇ [0ms] - #25 Require(21) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/config/config.local.js
+                                      ▇ [23ms] - #26 Load extend/agent.js
+                                      ▇ [1ms] - #27 Require(22) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-security/app/extend/agent.js
+                                      ▇ [19ms] - #28 Require(23) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-schedule/app/extend/agent.js
+                                       ▇ [0ms] - #29 Require(24) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-logrotator/app/extend/agent.js
+                                       ▇ [16ms] - #30 Load extend/context.js
+                                       ▇ [3ms] - #31 Require(25) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-security/app/extend/context.js
+                                       ▇ [0ms] - #32 Require(26) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-jsonp/app/extend/context.js
+                                       ▇ [0ms] - #33 Require(27) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-i18n/app/extend/context.js
+                                       ▇ [5ms] - #34 Require(28) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-multipart/app/extend/context.js
+                                       ▇ [1ms] - #35 Require(29) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-view/app/extend/context.js
+                                       ▇ [0ms] - #36 Require(30) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/app/extend/context.js
+                                       ▇ [5ms] - #37 Require(31) app/extend/context.ts
+                                       ▇ [8ms] - #38 Load agent.js
+                                       ▇ [1ms] - #39 Require(32) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-security/agent.js
+                                        ▇ [0ms] - #40 Require(33) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-onerror/agent.js
+                                        ▇ [2ms] - #41 Require(34) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-watcher/agent.js
+                                        ▇ [1ms] - #42 Require(35) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-schedule/agent.js
+                                        ▇ [3ms] - #43 Require(36) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-development/agent.js
+                                        ▇ [0ms] - #44 Require(37) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-logrotator/agent.js
+                                        ▇ [0ms] - #45 Require(38) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-sequelize/agent.js
+                                        ▇ [1ms] - #46 Require(39) /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg/agent.js
+                                        ▇▇▇▇▇▇▇▇ [174ms] - #47 Before Start in /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-watcher/lib/init.js:15:14
+                                        ▇▇▇▇▇▇▇▇ [168ms] - #48 Before Start in /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-schedule/agent.js:12:9
+                                        ▇▇▇▇▇▇▇▇ [176ms] - #49 Before Start in /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-development/agent.js:9:9
+                                              ▇ [34ms] - #50 Load "Symbol(model)" to Application
+                                               ▇▇ [42ms] - #51 Before Start in /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-sequelize/lib/loader.js:39:7
+2026-07-03 22:47:47,418 INFO 8849 [egg:core] dump config after ready, 2ms
+2026-07-03 22:47:48,541 INFO 8849 [egg-watcher] Received a change event from eventSource: {"event":"rename","path":"/Users/liujingjing/ljj/work/xiaochengx/code/backend/app/public","stat":{"dev":16777230,"mode":16877,"nlink":2,"uid":501,"gid":20,"rdev":0,"blksize":4096,"ino":149333684,"size":64,"blocks":0,"atimeMs":1783090068530.1018,"mtimeMs":1783090068530.1018,"ctimeMs":1783090068530.1384,"birthtimeMs":1783090068530.1018},"remove":false,"isDirectory":true,"isFile":false}
+2026-07-03 22:56:56,245 WARN 8849 [agent:development] reload worker because /Users/liujingjing/ljj/work/xiaochengx/code/backend/app/controller/admin.ts change
+2026-07-03 22:56:56,041 INFO 8849 [egg-watcher] Received a change event from eventSource: {"event":"change","path":"/Users/liujingjing/ljj/work/xiaochengx/code/backend/app/controller/admin.ts","stat":{"dev":16777230,"mode":33188,"nlink":1,"uid":501,"gid":20,"rdev":0,"blksize":4096,"ino":149214953,"size":5609,"blocks":16,"atimeMs":1783090616039.163,"mtimeMs":1783090615976.902,"ctimeMs":1783090615976.902,"birthtimeMs":1783087327218.4744},"remove":false,"isDirectory":false,"isFile":true}
+2026-07-03 22:57:09,785 WARN 8849 [agent:development] reload worker because /Users/liujingjing/ljj/work/xiaochengx/code/backend/app/router.ts change
+2026-07-03 22:57:09,584 INFO 8849 [egg-watcher] Received a change event from eventSource: {"event":"change","path":"/Users/liujingjing/ljj/work/xiaochengx/code/backend/app/router.ts","stat":{"dev":16777230,"mode":33188,"nlink":1,"uid":501,"gid":20,"rdev":0,"blksize":4096,"ino":149214985,"size":2562,"blocks":8,"atimeMs":1783087377759.6294,"mtimeMs":1783090629573.2227,"ctimeMs":1783090629573.2227,"birthtimeMs":1783087377231.8552},"remove":false,"isDirectory":false,"isFile":true}

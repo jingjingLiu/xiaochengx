@@ -1,0 +1,51 @@
+2026-07-03 22:41:45,456 ERROR 99319 nodejs.SequelizeAccessDeniedError: Access denied for user 'app'@'localhost' (using password: YES)
+    at ConnectionManager.connect (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/sequelize/src/dialects/mysql/connection-manager.js:118:17)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async ConnectionManager._connect (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/sequelize/src/dialects/abstract/connection-manager.js:332:24)
+    at async /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/sequelize/src/dialects/abstract/connection-manager.js:250:32
+    at async ConnectionManager.getConnection (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/sequelize/src/dialects/abstract/connection-manager.js:280:7)
+    at async /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/sequelize/src/sequelize.js:638:26
+    at async Sequelize.authenticate (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/sequelize/src/sequelize.js:972:5)
+    at async authenticate (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-sequelize/lib/loader.js:134:7)
+    at async authenticate (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-sequelize/lib/loader.js:142:7)
+    at async authenticate (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-sequelize/lib/loader.js:142:7)
+name: "SequelizeAccessDeniedError"
+parent: {"code":"ER_ACCESS_DENIED_ERROR","errno":1045,"sqlState":"28000","sqlMessage":"Access denied for user 'app'@'localhost' (using password: YES)"}
+original: {"code":"ER_ACCESS_DENIED_ERROR","errno":1045,"sqlState":"28000","sqlMessage":"Access denied for user 'app'@'localhost' (using password: YES)"}
+pid: 99319
+hostname: liujingjingdeMac-mini.local
+
+2026-07-03 22:41:57,422 ERROR 99766 nodejs.SequelizeAccessDeniedError: Access denied for user 'app'@'localhost' (using password: YES)
+    at ConnectionManager.connect (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/sequelize/src/dialects/mysql/connection-manager.js:118:17)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async ConnectionManager._connect (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/sequelize/src/dialects/abstract/connection-manager.js:332:24)
+    at async /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/sequelize/src/dialects/abstract/connection-manager.js:250:32
+    at async ConnectionManager.getConnection (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/sequelize/src/dialects/abstract/connection-manager.js:280:7)
+    at async /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/sequelize/src/sequelize.js:638:26
+    at async Sequelize.authenticate (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/sequelize/src/sequelize.js:972:5)
+    at async authenticate (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-sequelize/lib/loader.js:134:7)
+    at async authenticate (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-sequelize/lib/loader.js:142:7)
+    at async authenticate (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-sequelize/lib/loader.js:142:7)
+name: "SequelizeAccessDeniedError"
+parent: {"code":"ER_ACCESS_DENIED_ERROR","errno":1045,"sqlState":"28000","sqlMessage":"Access denied for user 'app'@'localhost' (using password: YES)"}
+original: {"code":"ER_ACCESS_DENIED_ERROR","errno":1045,"sqlState":"28000","sqlMessage":"Access denied for user 'app'@'localhost' (using password: YES)"}
+pid: 99766
+hostname: liujingjingdeMac-mini.local
+
+2026-07-03 22:42:25,947 ERROR 982 nodejs.SequelizeAccessDeniedError: Access denied for user 'app'@'localhost' (using password: YES)
+    at ConnectionManager.connect (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/sequelize/src/dialects/mysql/connection-manager.js:118:17)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async ConnectionManager._connect (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/sequelize/src/dialects/abstract/connection-manager.js:332:24)
+    at async /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/sequelize/src/dialects/abstract/connection-manager.js:250:32
+    at async ConnectionManager.getConnection (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/sequelize/src/dialects/abstract/connection-manager.js:280:7)
+    at async /Users/liujingjing/ljj/work/xiaochengx/code/node_modules/sequelize/src/sequelize.js:638:26
+    at async Sequelize.authenticate (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/sequelize/src/sequelize.js:972:5)
+    at async authenticate (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-sequelize/lib/loader.js:134:7)
+    at async authenticate (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-sequelize/lib/loader.js:142:7)
+    at async authenticate (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/egg-sequelize/lib/loader.js:142:7)
+name: "SequelizeAccessDeniedError"
+parent: {"code":"ER_ACCESS_DENIED_ERROR","errno":1045,"sqlState":"28000","sqlMessage":"Access denied for user 'app'@'localhost' (using password: YES)"}
+original: {"code":"ER_ACCESS_DENIED_ERROR","errno":1045,"sqlState":"28000","sqlMessage":"Access denied for user 'app'@'localhost' (using password: YES)"}
+pid: 982
+hostname: liujingjingdeMac-mini.local
+

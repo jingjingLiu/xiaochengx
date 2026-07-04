@@ -1,0 +1,354 @@
+2026-07-04 00:12:24,473 INFO 8849 [egg-logrotator] agent logger reload: got log-reload message
+2026-07-04 01:02:21,305 ERROR 8849 nodejs.ClusterClientNoResponseError: client no response in 435219ms exceeding maxIdleTime 60000ms, maybe the connection is close on other side.
+    at Timeout._onTimeout (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/cluster-client/lib/leader.js:79:25)
+    at listOnTimeout (node:internal/timers:594:17)
+    at processTimers (node:internal/timers:529:7)
+name: "ClusterClientNoResponseError"
+pid: 8849
+hostname: liujingjingdeMac-mini.local
+
+2026-07-04 01:18:00,720 ERROR 8849 nodejs.ClusterClientNoResponseError: client no response in 819398ms exceeding maxIdleTime 60000ms, maybe the connection is close on other side.
+    at Timeout._onTimeout (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/cluster-client/lib/leader.js:79:25)
+    at listOnTimeout (node:internal/timers:594:17)
+    at processTimers (node:internal/timers:529:7)
+name: "ClusterClientNoResponseError"
+pid: 8849
+hostname: liujingjingdeMac-mini.local
+
+2026-07-04 01:52:23,245 ERROR 8849 nodejs.ClusterClientNoResponseError: client no response in 911273ms exceeding maxIdleTime 60000ms, maybe the connection is close on other side.
+    at Timeout._onTimeout (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/cluster-client/lib/leader.js:79:25)
+    at listOnTimeout (node:internal/timers:594:17)
+    at processTimers (node:internal/timers:529:7)
+name: "ClusterClientNoResponseError"
+pid: 8849
+hostname: liujingjingdeMac-mini.local
+
+2026-07-04 02:09:34,760 ERROR 8849 nodejs.ClusterClientNoResponseError: client no response in 911494ms exceeding maxIdleTime 60000ms, maybe the connection is close on other side.
+    at Timeout._onTimeout (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/cluster-client/lib/leader.js:79:25)
+    at listOnTimeout (node:internal/timers:594:17)
+    at processTimers (node:internal/timers:529:7)
+name: "ClusterClientNoResponseError"
+pid: 8849
+hostname: liujingjingdeMac-mini.local
+
+2026-07-04 02:28:48,280 ERROR 8849 nodejs.ClusterClientNoResponseError: client no response in 913394ms exceeding maxIdleTime 60000ms, maybe the connection is close on other side.
+    at Timeout._onTimeout (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/cluster-client/lib/leader.js:79:25)
+    at listOnTimeout (node:internal/timers:594:17)
+    at processTimers (node:internal/timers:529:7)
+name: "ClusterClientNoResponseError"
+pid: 8849
+hostname: liujingjingdeMac-mini.local
+
+2026-07-04 03:03:12,012 ERROR 8849 nodejs.ClusterClientNoResponseError: client no response in 912387ms exceeding maxIdleTime 60000ms, maybe the connection is close on other side.
+    at Timeout._onTimeout (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/cluster-client/lib/leader.js:79:25)
+    at listOnTimeout (node:internal/timers:594:17)
+    at processTimers (node:internal/timers:529:7)
+name: "ClusterClientNoResponseError"
+pid: 8849
+hostname: liujingjingdeMac-mini.local
+
+2026-07-04 03:20:24,308 ERROR 8849 nodejs.ClusterClientNoResponseError: client no response in 912234ms exceeding maxIdleTime 60000ms, maybe the connection is close on other side.
+    at Timeout._onTimeout (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/cluster-client/lib/leader.js:79:25)
+    at listOnTimeout (node:internal/timers:594:17)
+    at processTimers (node:internal/timers:529:7)
+name: "ClusterClientNoResponseError"
+pid: 8849
+hostname: liujingjingdeMac-mini.local
+
+2026-07-04 03:37:35,647 ERROR 8849 nodejs.ClusterClientNoResponseError: client no response in 911321ms exceeding maxIdleTime 60000ms, maybe the connection is close on other side.
+    at Timeout._onTimeout (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/cluster-client/lib/leader.js:79:25)
+    at listOnTimeout (node:internal/timers:594:17)
+    at processTimers (node:internal/timers:529:7)
+name: "ClusterClientNoResponseError"
+pid: 8849
+hostname: liujingjingdeMac-mini.local
+
+2026-07-04 03:54:45,520 ERROR 8849 nodejs.ClusterClientNoResponseError: client no response in 909767ms exceeding maxIdleTime 60000ms, maybe the connection is close on other side.
+    at Timeout._onTimeout (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/cluster-client/lib/leader.js:79:25)
+    at listOnTimeout (node:internal/timers:594:17)
+    at processTimers (node:internal/timers:529:7)
+name: "ClusterClientNoResponseError"
+pid: 8849
+hostname: liujingjingdeMac-mini.local
+
+2026-07-04 04:11:56,863 ERROR 8849 nodejs.ClusterClientNoResponseError: client no response in 911330ms exceeding maxIdleTime 60000ms, maybe the connection is close on other side.
+    at Timeout._onTimeout (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/cluster-client/lib/leader.js:79:25)
+    at listOnTimeout (node:internal/timers:594:17)
+    at processTimers (node:internal/timers:529:7)
+name: "ClusterClientNoResponseError"
+pid: 8849
+hostname: liujingjingdeMac-mini.local
+
+2026-07-04 04:29:09,249 ERROR 8849 nodejs.ClusterClientNoResponseError: client no response in 912314ms exceeding maxIdleTime 60000ms, maybe the connection is close on other side.
+    at Timeout._onTimeout (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/cluster-client/lib/leader.js:79:25)
+    at listOnTimeout (node:internal/timers:594:17)
+    at processTimers (node:internal/timers:529:7)
+name: "ClusterClientNoResponseError"
+pid: 8849
+hostname: liujingjingdeMac-mini.local
+
+2026-07-04 04:48:21,738 ERROR 8849 nodejs.ClusterClientNoResponseError: client no response in 912528ms exceeding maxIdleTime 60000ms, maybe the connection is close on other side.
+    at Timeout._onTimeout (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/cluster-client/lib/leader.js:79:25)
+    at listOnTimeout (node:internal/timers:594:17)
+    at processTimers (node:internal/timers:529:7)
+name: "ClusterClientNoResponseError"
+pid: 8849
+hostname: liujingjingdeMac-mini.local
+
+2026-07-04 04:54:06,817 ERROR 8849 nodejs.ClusterClientNoResponseError: client no response in 225053ms exceeding maxIdleTime 60000ms, maybe the connection is close on other side.
+    at Timeout._onTimeout (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/cluster-client/lib/leader.js:79:25)
+    at listOnTimeout (node:internal/timers:594:17)
+    at processTimers (node:internal/timers:529:7)
+name: "ClusterClientNoResponseError"
+pid: 8849
+hostname: liujingjingdeMac-mini.local
+
+2026-07-04 05:11:18,146 ERROR 8849 nodejs.ClusterClientNoResponseError: client no response in 911308ms exceeding maxIdleTime 60000ms, maybe the connection is close on other side.
+    at Timeout._onTimeout (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/cluster-client/lib/leader.js:79:25)
+    at listOnTimeout (node:internal/timers:594:17)
+    at processTimers (node:internal/timers:529:7)
+name: "ClusterClientNoResponseError"
+pid: 8849
+hostname: liujingjingdeMac-mini.local
+
+2026-07-04 05:28:28,550 ERROR 8849 nodejs.ClusterClientNoResponseError: client no response in 910396ms exceeding maxIdleTime 60000ms, maybe the connection is close on other side.
+    at Timeout._onTimeout (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/cluster-client/lib/leader.js:79:25)
+    at listOnTimeout (node:internal/timers:594:17)
+    at processTimers (node:internal/timers:529:7)
+name: "ClusterClientNoResponseError"
+pid: 8849
+hostname: liujingjingdeMac-mini.local
+
+2026-07-04 05:45:40,925 ERROR 8849 nodejs.ClusterClientNoResponseError: client no response in 912317ms exceeding maxIdleTime 60000ms, maybe the connection is close on other side.
+    at Timeout._onTimeout (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/cluster-client/lib/leader.js:79:25)
+    at listOnTimeout (node:internal/timers:594:17)
+    at processTimers (node:internal/timers:529:7)
+name: "ClusterClientNoResponseError"
+pid: 8849
+hostname: liujingjingdeMac-mini.local
+
+2026-07-04 06:20:24,536 ERROR 8849 nodejs.ClusterClientNoResponseError: client no response in 911221ms exceeding maxIdleTime 60000ms, maybe the connection is close on other side.
+    at Timeout._onTimeout (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/cluster-client/lib/leader.js:79:25)
+    at listOnTimeout (node:internal/timers:594:17)
+    at processTimers (node:internal/timers:529:7)
+name: "ClusterClientNoResponseError"
+pid: 8849
+hostname: liujingjingdeMac-mini.local
+
+2026-07-04 06:37:36,041 ERROR 8849 nodejs.ClusterClientNoResponseError: client no response in 911484ms exceeding maxIdleTime 60000ms, maybe the connection is close on other side.
+    at Timeout._onTimeout (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/cluster-client/lib/leader.js:79:25)
+    at listOnTimeout (node:internal/timers:594:17)
+    at processTimers (node:internal/timers:529:7)
+name: "ClusterClientNoResponseError"
+pid: 8849
+hostname: liujingjingdeMac-mini.local
+
+2026-07-04 06:54:49,350 ERROR 8849 nodejs.ClusterClientNoResponseError: client no response in 913279ms exceeding maxIdleTime 60000ms, maybe the connection is close on other side.
+    at Timeout._onTimeout (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/cluster-client/lib/leader.js:79:25)
+    at listOnTimeout (node:internal/timers:594:17)
+    at processTimers (node:internal/timers:529:7)
+name: "ClusterClientNoResponseError"
+pid: 8849
+hostname: liujingjingdeMac-mini.local
+
+2026-07-04 07:12:00,691 ERROR 8849 nodejs.ClusterClientNoResponseError: client no response in 911293ms exceeding maxIdleTime 60000ms, maybe the connection is close on other side.
+    at Timeout._onTimeout (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/cluster-client/lib/leader.js:79:25)
+    at listOnTimeout (node:internal/timers:594:17)
+    at processTimers (node:internal/timers:529:7)
+name: "ClusterClientNoResponseError"
+pid: 8849
+hostname: liujingjingdeMac-mini.local
+
+2026-07-04 07:29:11,093 ERROR 8849 nodejs.ClusterClientNoResponseError: client no response in 910348ms exceeding maxIdleTime 60000ms, maybe the connection is close on other side.
+    at Timeout._onTimeout (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/cluster-client/lib/leader.js:79:25)
+    at listOnTimeout (node:internal/timers:594:17)
+    at processTimers (node:internal/timers:529:7)
+name: "ClusterClientNoResponseError"
+pid: 8849
+hostname: liujingjingdeMac-mini.local
+
+2026-07-04 07:55:48,523 ERROR 8849 nodejs.ClusterClientNoResponseError: client no response in 445194ms exceeding maxIdleTime 60000ms, maybe the connection is close on other side.
+    at Timeout._onTimeout (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/cluster-client/lib/leader.js:79:25)
+    at listOnTimeout (node:internal/timers:594:17)
+    at processTimers (node:internal/timers:529:7)
+name: "ClusterClientNoResponseError"
+pid: 8849
+hostname: liujingjingdeMac-mini.local
+
+2026-07-04 08:12:59,841 ERROR 8849 nodejs.ClusterClientNoResponseError: client no response in 911307ms exceeding maxIdleTime 60000ms, maybe the connection is close on other side.
+    at Timeout._onTimeout (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/cluster-client/lib/leader.js:79:25)
+    at listOnTimeout (node:internal/timers:594:17)
+    at processTimers (node:internal/timers:529:7)
+name: "ClusterClientNoResponseError"
+pid: 8849
+hostname: liujingjingdeMac-mini.local
+
+2026-07-04 08:30:12,089 ERROR 8849 nodejs.ClusterClientNoResponseError: client no response in 912237ms exceeding maxIdleTime 60000ms, maybe the connection is close on other side.
+    at Timeout._onTimeout (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/cluster-client/lib/leader.js:79:25)
+    at listOnTimeout (node:internal/timers:594:17)
+    at processTimers (node:internal/timers:529:7)
+name: "ClusterClientNoResponseError"
+pid: 8849
+hostname: liujingjingdeMac-mini.local
+
+2026-07-04 08:47:23,445 ERROR 8849 nodejs.ClusterClientNoResponseError: client no response in 911373ms exceeding maxIdleTime 60000ms, maybe the connection is close on other side.
+    at Timeout._onTimeout (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/cluster-client/lib/leader.js:79:25)
+    at listOnTimeout (node:internal/timers:594:17)
+    at processTimers (node:internal/timers:529:7)
+name: "ClusterClientNoResponseError"
+pid: 8849
+hostname: liujingjingdeMac-mini.local
+
+2026-07-04 08:56:48,225 ERROR 8849 nodejs.ClusterClientNoResponseError: client no response in 444662ms exceeding maxIdleTime 60000ms, maybe the connection is close on other side.
+    at Timeout._onTimeout (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/cluster-client/lib/leader.js:79:25)
+    at listOnTimeout (node:internal/timers:594:17)
+    at processTimers (node:internal/timers:529:7)
+name: "ClusterClientNoResponseError"
+pid: 8849
+hostname: liujingjingdeMac-mini.local
+
+2026-07-04 09:14:00,460 ERROR 8849 nodejs.ClusterClientNoResponseError: client no response in 912222ms exceeding maxIdleTime 60000ms, maybe the connection is close on other side.
+    at Timeout._onTimeout (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/cluster-client/lib/leader.js:79:25)
+    at listOnTimeout (node:internal/timers:594:17)
+    at processTimers (node:internal/timers:529:7)
+name: "ClusterClientNoResponseError"
+pid: 8849
+hostname: liujingjingdeMac-mini.local
+
+2026-07-04 09:31:12,836 ERROR 8849 nodejs.ClusterClientNoResponseError: client no response in 912314ms exceeding maxIdleTime 60000ms, maybe the connection is close on other side.
+    at Timeout._onTimeout (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/cluster-client/lib/leader.js:79:25)
+    at listOnTimeout (node:internal/timers:594:17)
+    at processTimers (node:internal/timers:529:7)
+name: "ClusterClientNoResponseError"
+pid: 8849
+hostname: liujingjingdeMac-mini.local
+
+2026-07-04 09:48:24,488 ERROR 8849 nodejs.ClusterClientNoResponseError: client no response in 911645ms exceeding maxIdleTime 60000ms, maybe the connection is close on other side.
+    at Timeout._onTimeout (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/cluster-client/lib/leader.js:79:25)
+    at listOnTimeout (node:internal/timers:594:17)
+    at processTimers (node:internal/timers:529:7)
+name: "ClusterClientNoResponseError"
+pid: 8849
+hostname: liujingjingdeMac-mini.local
+
+2026-07-04 09:57:48,110 ERROR 8849 nodejs.ClusterClientNoResponseError: client no response in 443608ms exceeding maxIdleTime 60000ms, maybe the connection is close on other side.
+    at Timeout._onTimeout (/Users/liujingjing/ljj/work/xiaochengx/code/node_modules/cluster-client/lib/leader.js:79:25)
+    at listOnTimeout (node:internal/timers:594:17)
+    at processTimers (node:internal/timers:529:7)
+name: "ClusterClientNoResponseError"
+pid: 8849
+hostname: liujingjingdeMac-mini.local
+
+2026-07-04 10:54:17,082 WARN 8849 [agent:development] reload worker because /Users/liujingjing/ljj/work/xiaochengx/code/backend/config/config.default.ts change
+2026-07-04 10:54:16,879 INFO 8849 [egg-watcher] Received a change event from eventSource: {"event":"change","path":"/Users/liujingjing/ljj/work/xiaochengx/code/backend/config/config.default.ts","stat":{"dev":16777230,"mode":33188,"nlink":1,"uid":501,"gid":20,"rdev":0,"blksize":4096,"ino":149214698,"size":1098,"blocks":8,"atimeMs":1783133656826.034,"mtimeMs":1783133656814.8865,"ctimeMs":1783133656814.8865,"birthtimeMs":1783087100866.6133},"remove":false,"isDirectory":false,"isFile":true}
+2026-07-04 10:54:26,004 WARN 8849 [agent:development] reload worker because /Users/liujingjing/ljj/work/xiaochengx/code/backend/app/controller/admin.ts change
+2026-07-04 10:54:25,752 INFO 8849 [egg-watcher] Received a change event from eventSource: {"event":"change","path":"/Users/liujingjing/ljj/work/xiaochengx/code/backend/app/controller/admin.ts","stat":{"dev":16777230,"mode":33188,"nlink":1,"uid":501,"gid":20,"rdev":0,"blksize":4096,"ino":149214953,"size":6776,"blocks":16,"atimeMs":1783090616428.3066,"mtimeMs":1783133665740.6985,"ctimeMs":1783133665740.6985,"birthtimeMs":1783087327218.4744},"remove":false,"isDirectory":false,"isFile":true}
+2026-07-04 10:54:25,802 INFO 8849 [egg-watcher] Received a change event from eventSource: {"event":"change","path":"/Users/liujingjing/ljj/work/xiaochengx/code/backend/app/controller/admin.ts","stat":{"dev":16777230,"mode":33188,"nlink":1,"uid":501,"gid":20,"rdev":0,"blksize":4096,"ino":149214953,"size":6776,"blocks":16,"atimeMs":1783133665801.637,"mtimeMs":1783133665740.6985,"ctimeMs":1783133665740.6985,"birthtimeMs":1783087327218.4744},"remove":false,"isDirectory":false,"isFile":true}
+2026-07-04 11:10:09,783 INFO 89172 [egg-sequelize](1ms) Executed (default): SELECT 1+1 AS result
+2026-07-04 11:10:09,569 INFO 89172 [egg:logger] init all loggers with options: {"dir":"/Users/liujingjing/ljj/work/xiaochengx/code/backend/logs/miniproduct-order-backend","encoding":"utf8","env":"local","level":"INFO","consoleLevel":"INFO","disableConsoleAfterReady":false,"outputJSON":false,"buffer":true,"appLogName":"miniproduct-order-backend-web.log","coreLogName":"egg-web.log","agentLogName":"egg-agent.log","errorLogName":"common-error.log","coreLogger":{"consoleLevel":"WARN"},"allowDebugAtProd":false,"enablePerformanceTimer":false,"enableFastContextLogger":false,"type":"agent","localStorage":{"enabled":false}}
+2026-07-04 11:10:09,735 INFO 89172 [egg:core] dump config after load, 4ms
+2026-07-04 11:10:09,752 INFO 89172 [egg-watcher] Start watching: ["/Users/liujingjing/ljj/work/xiaochengx/code/backend/app","/Users/liujingjing/ljj/work/xiaochengx/code/backend/config","/Users/liujingjing/ljj/work/xiaochengx/code/backend/mocks","/Users/liujingjing/ljj/work/xiaochengx/code/backend/mocks_proxy","/Users/liujingjing/ljj/work/xiaochengx/code/backend/app.js"]
+2026-07-04 11:10:09,752 INFO 89172 [egg-watcher] Start watching: "/Users/liujingjing/ljj/work/xiaochengx/code/backend/app"
+2026-07-04 11:10:09,753 INFO 89172 [egg-watcher] Start watching: "/Users/liujingjing/ljj/work/xiaochengx/code/backend/config"
+2026-07-04 11:10:09,753 INFO 89172 [egg-watcher] Start watching: "/Users/liujingjing/ljj/work/xiaochengx/code/backend/mocks"
+2026-07-04 11:10:09,753 INFO 89172 [egg-watcher] Start watching: "/Users/liujingjing/ljj/work/xiaochengx/code/backend/mocks_proxy"
+2026-07-04 11:10:09,753 INFO 89172 [egg-watcher] Start watching: "/Users/liujingjing/ljj/work/xiaochengx/code/backend/app.js"
+2026-07-04 11:10:09,753 INFO 89172 [egg-watcher:agent] watcher start success
+2026-07-04 11:10:09,785 INFO 89172 egg start timeline:
+▇▇▇▇▇▇▇▇▇▇ [228ms] - #0 Process Start
+          ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ [870ms] - #1 Application Start
+          ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇ [569ms] - #2 Load Plugin
+                                    ▇ [30ms] - #3 Load Config
+                                    ▇ [25ms] - #4 Require(0) config/config.default.ts
+                                     ▇ [0ms] - #5 Require(1) node_modules/egg-session/config/config.default.js
+                                     ▇ [0ms] - #6 Require(2) node_modules/egg-security/config/config.default.js
+                                     ▇ [0ms] - #7 Require(3) node_modules/egg-jsonp/config/config.default.js
+                                     ▇ [0ms] - #8 Require(4) node_modules/egg-onerror/config/config.default.js
+                                     ▇ [0ms] - #9 Require(5) node_modules/egg-i18n/config/config.default.js
+                                     ▇ [0ms] - #10 Require(6) node_modules/egg-watcher/config/config.default.js
+                                     ▇ [1ms] - #11 Require(7) node_modules/egg-schedule/config/config.default.js
+                                     ▇ [0ms] - #12 Require(8) node_modules/egg-multipart/config/config.default.js
+                                     ▇ [0ms] - #13 Require(9) node_modules/egg-development/config/config.default.js
+                                     ▇ [0ms] - #14 Require(10) node_modules/egg-logrotator/config/config.default.js
+                                     ▇ [0ms] - #15 Require(11) node_modules/egg-static/config/config.default.js
+                                     ▇ [0ms] - #16 Require(12) node_modules/egg-view/config/config.default.js
+                                     ▇ [0ms] - #17 Require(13) node_modules/egg-cors/config/config.default.js
+                                     ▇ [0ms] - #18 Require(14) node_modules/egg-jwt/config/config.default.js
+                                     ▇ [0ms] - #19 Require(15) node_modules/egg-sequelize/config/config.default.js
+                                     ▇ [0ms] - #20 Require(16) node_modules/egg/config/config.default.js
+                                     ▇ [0ms] - #21 Require(17) config/config.default.ts
+                                     ▇ [0ms] - #22 Require(18) node_modules/egg-security/config/config.local.js
+                                     ▇ [0ms] - #23 Require(19) node_modules/egg-watcher/config/config.local.js
+                                     ▇ [0ms] - #24 Require(20) node_modules/egg-view/config/config.local.js
+                                     ▇ [0ms] - #25 Require(21) node_modules/egg/config/config.local.js
+                                     ▇ [25ms] - #26 Load extend/agent.js
+                                     ▇ [1ms] - #27 Require(22) node_modules/egg-security/app/extend/agent.js
+                                     ▇ [20ms] - #28 Require(23) node_modules/egg-schedule/app/extend/agent.js
+                                      ▇ [0ms] - #29 Require(24) node_modules/egg-logrotator/app/extend/agent.js
+                                      ▇ [19ms] - #30 Load extend/context.js
+                                      ▇ [4ms] - #31 Require(25) node_modules/egg-security/app/extend/context.js
+                                       ▇ [1ms] - #32 Require(26) node_modules/egg-jsonp/app/extend/context.js
+                                       ▇ [0ms] - #33 Require(27) node_modules/egg-i18n/app/extend/context.js
+                                       ▇ [7ms] - #34 Require(28) node_modules/egg-multipart/app/extend/context.js
+                                       ▇ [1ms] - #35 Require(29) node_modules/egg-view/app/extend/context.js
+                                       ▇ [0ms] - #36 Require(30) node_modules/egg/app/extend/context.js
+                                       ▇ [3ms] - #37 Require(31) app/extend/context.ts
+                                       ▇ [8ms] - #38 Load agent.js
+                                       ▇ [0ms] - #39 Require(32) node_modules/egg-security/agent.js
+                                       ▇ [1ms] - #40 Require(33) node_modules/egg-onerror/agent.js
+                                       ▇ [2ms] - #41 Require(34) node_modules/egg-watcher/agent.js
+                                       ▇ [0ms] - #42 Require(35) node_modules/egg-schedule/agent.js
+                                       ▇ [4ms] - #43 Require(36) node_modules/egg-development/agent.js
+                                        ▇ [0ms] - #44 Require(37) node_modules/egg-logrotator/agent.js
+                                        ▇ [0ms] - #45 Require(38) node_modules/egg-sequelize/agent.js
+                                        ▇ [0ms] - #46 Require(39) node_modules/egg/agent.js
+                                        ▇▇▇▇▇▇▇▇ [183ms] - #47 Before Start in node_modules/egg-watcher/lib/init.js:15:14
+                                        ▇▇▇▇▇▇▇▇ [176ms] - #48 Before Start in node_modules/egg-schedule/agent.js:12:9
+                                        ▇▇▇▇▇▇▇▇ [185ms] - #49 Before Start in node_modules/egg-development/agent.js:9:9
+                                              ▇ [31ms] - #50 Load "Symbol(model)" to Application
+                                               ▇▇ [53ms] - #51 Before Start in node_modules/egg-sequelize/lib/loader.js:39:7
+2026-07-04 11:10:09,785 INFO 89172 [egg:core] dump config after ready, 1ms
+2026-07-04 12:05:27,369 INFO 8849 [egg-watcher] Received a change event from eventSource: {"event":"change","path":"/Users/liujingjing/ljj/work/xiaochengx/code/backend/app/service/catalog.ts","stat":{"dev":16777230,"mode":33188,"nlink":1,"uid":501,"gid":20,"rdev":0,"blksize":4096,"ino":149214851,"size":2977,"blocks":8,"atimeMs":1783137927317.5496,"mtimeMs":1783137927306.4465,"ctimeMs":1783137927306.4465,"birthtimeMs":1783087271536.1672},"remove":false,"isDirectory":false,"isFile":true}
+2026-07-04 12:05:27,370 INFO 89172 [egg-watcher] Received a change event from eventSource: {"event":"change","path":"/Users/liujingjing/ljj/work/xiaochengx/code/backend/app/service/catalog.ts","stat":{"dev":16777230,"mode":33188,"nlink":1,"uid":501,"gid":20,"rdev":0,"blksize":4096,"ino":149214851,"size":2977,"blocks":8,"atimeMs":1783137927317.5496,"mtimeMs":1783137927306.4465,"ctimeMs":1783137927306.4465,"birthtimeMs":1783087271536.1672},"remove":false,"isDirectory":false,"isFile":true}
+2026-07-04 12:05:27,572 WARN 8849 [agent:development] reload worker because /Users/liujingjing/ljj/work/xiaochengx/code/backend/app/service/catalog.ts change
+2026-07-04 12:05:27,572 WARN 89172 [agent:development] reload worker because /Users/liujingjing/ljj/work/xiaochengx/code/backend/app/service/catalog.ts change
+2026-07-04 13:13:23,289 WARN 8849 [agent:development] reload worker because /Users/liujingjing/ljj/work/xiaochengx/code/backend/app/controller/admin.ts change
+2026-07-04 13:13:23,087 INFO 8849 [egg-watcher] Received a change event from eventSource: {"event":"change","path":"/Users/liujingjing/ljj/work/xiaochengx/code/backend/app/controller/admin.ts","stat":{"dev":16777230,"mode":33188,"nlink":1,"uid":501,"gid":20,"rdev":0,"blksize":4096,"ino":149214953,"size":7096,"blocks":16,"atimeMs":1783142003065.9211,"mtimeMs":1783142003024.7458,"ctimeMs":1783142003024.7458,"birthtimeMs":1783087327218.4744},"remove":false,"isDirectory":false,"isFile":true}
+2026-07-04 13:13:23,288 WARN 89172 [agent:development] reload worker because /Users/liujingjing/ljj/work/xiaochengx/code/backend/app/controller/admin.ts change
+2026-07-04 13:13:23,087 INFO 89172 [egg-watcher] Received a change event from eventSource: {"event":"change","path":"/Users/liujingjing/ljj/work/xiaochengx/code/backend/app/controller/admin.ts","stat":{"dev":16777230,"mode":33188,"nlink":1,"uid":501,"gid":20,"rdev":0,"blksize":4096,"ino":149214953,"size":7096,"blocks":16,"atimeMs":1783142003065.9211,"mtimeMs":1783142003024.7458,"ctimeMs":1783142003024.7458,"birthtimeMs":1783087327218.4744},"remove":false,"isDirectory":false,"isFile":true}
+2026-07-04 13:14:15,314 INFO 8849 [egg-watcher] Received a change event from eventSource: {"event":"change","path":"/Users/liujingjing/ljj/work/xiaochengx/code/backend/app/controller/admin.ts","stat":{"dev":16777230,"mode":33188,"nlink":1,"uid":501,"gid":20,"rdev":0,"blksize":4096,"ino":149214953,"size":7103,"blocks":16,"atimeMs":1783142055261.5588,"mtimeMs":1783142055251.117,"ctimeMs":1783142055251.117,"birthtimeMs":1783087327218.4744},"remove":false,"isDirectory":false,"isFile":true}
+2026-07-04 13:14:15,313 INFO 89172 [egg-watcher] Received a change event from eventSource: {"event":"change","path":"/Users/liujingjing/ljj/work/xiaochengx/code/backend/app/controller/admin.ts","stat":{"dev":16777230,"mode":33188,"nlink":1,"uid":501,"gid":20,"rdev":0,"blksize":4096,"ino":149214953,"size":7103,"blocks":16,"atimeMs":1783142055261.5588,"mtimeMs":1783142055251.117,"ctimeMs":1783142055251.117,"birthtimeMs":1783087327218.4744},"remove":false,"isDirectory":false,"isFile":true}
+2026-07-04 13:14:15,516 WARN 8849 [agent:development] reload worker because /Users/liujingjing/ljj/work/xiaochengx/code/backend/app/controller/admin.ts change
+2026-07-04 13:14:15,516 WARN 89172 [agent:development] reload worker because /Users/liujingjing/ljj/work/xiaochengx/code/backend/app/controller/admin.ts change
+2026-07-04 13:20:03,651 WARN 8849 [agent:development] reload worker because /Users/liujingjing/ljj/work/xiaochengx/code/backend/app/controller/admin.ts change
+2026-07-04 13:20:03,448 INFO 8849 [egg-watcher] Received a change event from eventSource: {"event":"change","path":"/Users/liujingjing/ljj/work/xiaochengx/code/backend/app/controller/admin.ts","stat":{"dev":16777230,"mode":33188,"nlink":1,"uid":501,"gid":20,"rdev":0,"blksize":4096,"ino":149214953,"size":7140,"blocks":16,"atimeMs":1783142403399.3545,"mtimeMs":1783142403381.6113,"ctimeMs":1783142403381.6113,"birthtimeMs":1783087327218.4744},"remove":false,"isDirectory":false,"isFile":true}
+2026-07-04 13:20:03,648 WARN 89172 [agent:development] reload worker because /Users/liujingjing/ljj/work/xiaochengx/code/backend/app/controller/admin.ts change
+2026-07-04 13:20:03,445 INFO 89172 [egg-watcher] Received a change event from eventSource: {"event":"change","path":"/Users/liujingjing/ljj/work/xiaochengx/code/backend/app/controller/admin.ts","stat":{"dev":16777230,"mode":33188,"nlink":1,"uid":501,"gid":20,"rdev":0,"blksize":4096,"ino":149214953,"size":7140,"blocks":16,"atimeMs":1783142403399.3545,"mtimeMs":1783142403381.6113,"ctimeMs":1783142403381.6113,"birthtimeMs":1783087327218.4744},"remove":false,"isDirectory":false,"isFile":true}
+2026-07-04 13:20:13,074 WARN 8849 [agent:development] reload worker because /Users/liujingjing/ljj/work/xiaochengx/code/backend/app/model/brand.ts change
+2026-07-04 13:20:12,872 INFO 8849 [egg-watcher] Received a change event from eventSource: {"event":"change","path":"/Users/liujingjing/ljj/work/xiaochengx/code/backend/app/model/brand.ts","stat":{"dev":16777230,"mode":33188,"nlink":1,"uid":501,"gid":20,"rdev":0,"blksize":4096,"ino":149214737,"size":728,"blocks":8,"atimeMs":1783087162141.1592,"mtimeMs":1783142412861.727,"ctimeMs":1783142412861.727,"birthtimeMs":1783087161607.377},"remove":false,"isDirectory":false,"isFile":true}
+2026-07-04 13:20:13,074 WARN 89172 [agent:development] reload worker because /Users/liujingjing/ljj/work/xiaochengx/code/backend/app/model/brand.ts change
+2026-07-04 13:20:12,872 INFO 89172 [egg-watcher] Received a change event from eventSource: {"event":"change","path":"/Users/liujingjing/ljj/work/xiaochengx/code/backend/app/model/brand.ts","stat":{"dev":16777230,"mode":33188,"nlink":1,"uid":501,"gid":20,"rdev":0,"blksize":4096,"ino":149214737,"size":728,"blocks":8,"atimeMs":1783087162141.1592,"mtimeMs":1783142412861.727,"ctimeMs":1783142412861.727,"birthtimeMs":1783087161607.377},"remove":false,"isDirectory":false,"isFile":true}
+2026-07-04 14:01:36,282 WARN 8849 [agent:development] reload worker because /Users/liujingjing/ljj/work/xiaochengx/code/backend/app/controller/admin.ts change
+2026-07-04 14:01:36,079 INFO 8849 [egg-watcher] Received a change event from eventSource: {"event":"change","path":"/Users/liujingjing/ljj/work/xiaochengx/code/backend/app/controller/admin.ts","stat":{"dev":16777230,"mode":33188,"nlink":1,"uid":501,"gid":20,"rdev":0,"blksize":4096,"ino":149214953,"size":7898,"blocks":16,"atimeMs":1783144896077.9758,"mtimeMs":1783144896016.3074,"ctimeMs":1783144896016.3074,"birthtimeMs":1783087327218.4744},"remove":false,"isDirectory":false,"isFile":true}
+2026-07-04 14:01:36,282 WARN 89172 [agent:development] reload worker because /Users/liujingjing/ljj/work/xiaochengx/code/backend/app/controller/admin.ts change
+2026-07-04 14:01:36,079 INFO 89172 [egg-watcher] Received a change event from eventSource: {"event":"change","path":"/Users/liujingjing/ljj/work/xiaochengx/code/backend/app/controller/admin.ts","stat":{"dev":16777230,"mode":33188,"nlink":1,"uid":501,"gid":20,"rdev":0,"blksize":4096,"ino":149214953,"size":7898,"blocks":16,"atimeMs":1783144896077.9758,"mtimeMs":1783144896016.3074,"ctimeMs":1783144896016.3074,"birthtimeMs":1783087327218.4744},"remove":false,"isDirectory":false,"isFile":true}
+2026-07-04 14:01:45,657 WARN 8849 [agent:development] reload worker because /Users/liujingjing/ljj/work/xiaochengx/code/backend/app/router.ts change
+2026-07-04 14:01:45,455 INFO 8849 [egg-watcher] Received a change event from eventSource: {"event":"change","path":"/Users/liujingjing/ljj/work/xiaochengx/code/backend/app/router.ts","stat":{"dev":16777230,"mode":33188,"nlink":1,"uid":501,"gid":20,"rdev":0,"blksize":4096,"ino":149214985,"size":2729,"blocks":8,"atimeMs":1783144905454.81,"mtimeMs":1783144905443.9333,"ctimeMs":1783144905443.9333,"birthtimeMs":1783087377231.8552},"remove":false,"isDirectory":false,"isFile":true}
+2026-07-04 14:01:45,657 WARN 89172 [agent:development] reload worker because /Users/liujingjing/ljj/work/xiaochengx/code/backend/app/router.ts change
+2026-07-04 14:01:45,455 INFO 89172 [egg-watcher] Received a change event from eventSource: {"event":"change","path":"/Users/liujingjing/ljj/work/xiaochengx/code/backend/app/router.ts","stat":{"dev":16777230,"mode":33188,"nlink":1,"uid":501,"gid":20,"rdev":0,"blksize":4096,"ino":149214985,"size":2729,"blocks":8,"atimeMs":1783144905454.81,"mtimeMs":1783144905443.9333,"ctimeMs":1783144905443.9333,"birthtimeMs":1783087377231.8552},"remove":false,"isDirectory":false,"isFile":true}
+2026-07-04 14:02:04,857 WARN 8849 [agent:development] reload worker because /Users/liujingjing/ljj/work/xiaochengx/code/backend/app/controller/mini.ts change
+2026-07-04 14:02:04,654 INFO 8849 [egg-watcher] Received a change event from eventSource: {"event":"change","path":"/Users/liujingjing/ljj/work/xiaochengx/code/backend/app/controller/mini.ts","stat":{"dev":16777230,"mode":33188,"nlink":1,"uid":501,"gid":20,"rdev":0,"blksize":4096,"ino":149214972,"size":4557,"blocks":16,"atimeMs":1783144924653.0764,"mtimeMs":1783144924591.0007,"ctimeMs":1783144924591.0007,"birthtimeMs":1783087357582.6023},"remove":false,"isDirectory":false,"isFile":true}
+2026-07-04 14:02:04,857 WARN 89172 [agent:development] reload worker because /Users/liujingjing/ljj/work/xiaochengx/code/backend/app/controller/mini.ts change
+2026-07-04 14:02:04,654 INFO 89172 [egg-watcher] Received a change event from eventSource: {"event":"change","path":"/Users/liujingjing/ljj/work/xiaochengx/code/backend/app/controller/mini.ts","stat":{"dev":16777230,"mode":33188,"nlink":1,"uid":501,"gid":20,"rdev":0,"blksize":4096,"ino":149214972,"size":4557,"blocks":16,"atimeMs":1783144924653.0764,"mtimeMs":1783144924591.0007,"ctimeMs":1783144924591.0007,"birthtimeMs":1783087357582.6023},"remove":false,"isDirectory":false,"isFile":true}
+2026-07-04 14:15:23,752 WARN 8849 [agent:development] reload worker because /Users/liujingjing/ljj/work/xiaochengx/code/backend/app/controller/mini.ts change
+2026-07-04 14:15:23,549 INFO 8849 [egg-watcher] Received a change event from eventSource: {"event":"change","path":"/Users/liujingjing/ljj/work/xiaochengx/code/backend/app/controller/mini.ts","stat":{"dev":16777230,"mode":33188,"nlink":1,"uid":501,"gid":20,"rdev":0,"blksize":4096,"ino":149214972,"size":6684,"blocks":16,"atimeMs":1783145723548.408,"mtimeMs":1783145723487.246,"ctimeMs":1783145723487.246,"birthtimeMs":1783087357582.6023},"remove":false,"isDirectory":false,"isFile":true}
+2026-07-04 14:15:23,752 WARN 89172 [agent:development] reload worker because /Users/liujingjing/ljj/work/xiaochengx/code/backend/app/controller/mini.ts change
+2026-07-04 14:15:23,550 INFO 89172 [egg-watcher] Received a change event from eventSource: {"event":"change","path":"/Users/liujingjing/ljj/work/xiaochengx/code/backend/app/controller/mini.ts","stat":{"dev":16777230,"mode":33188,"nlink":1,"uid":501,"gid":20,"rdev":0,"blksize":4096,"ino":149214972,"size":6684,"blocks":16,"atimeMs":1783145723548.408,"mtimeMs":1783145723487.246,"ctimeMs":1783145723487.246,"birthtimeMs":1783087357582.6023},"remove":false,"isDirectory":false,"isFile":true}
+2026-07-04 14:15:34,693 WARN 8849 [agent:development] reload worker because /Users/liujingjing/ljj/work/xiaochengx/code/backend/app/router.ts change
+2026-07-04 14:15:34,492 INFO 8849 [egg-watcher] Received a change event from eventSource: {"event":"change","path":"/Users/liujingjing/ljj/work/xiaochengx/code/backend/app/router.ts","stat":{"dev":16777230,"mode":33188,"nlink":1,"uid":501,"gid":20,"rdev":0,"blksize":4096,"ino":149214985,"size":2811,"blocks":8,"atimeMs":1783145734492.126,"mtimeMs":1783145734479.842,"ctimeMs":1783145734479.842,"birthtimeMs":1783087377231.8552},"remove":false,"isDirectory":false,"isFile":true}
+2026-07-04 14:15:34,696 WARN 89172 [agent:development] reload worker because /Users/liujingjing/ljj/work/xiaochengx/code/backend/app/router.ts change
+2026-07-04 14:15:34,493 INFO 89172 [egg-watcher] Received a change event from eventSource: {"event":"change","path":"/Users/liujingjing/ljj/work/xiaochengx/code/backend/app/router.ts","stat":{"dev":16777230,"mode":33188,"nlink":1,"uid":501,"gid":20,"rdev":0,"blksize":4096,"ino":149214985,"size":2811,"blocks":8,"atimeMs":1783145734492.126,"mtimeMs":1783145734479.842,"ctimeMs":1783145734479.842,"birthtimeMs":1783087377231.8552},"remove":false,"isDirectory":false,"isFile":true}
+2026-07-04 14:46:05,659 WARN 89172 [agent:development] reload worker because /Users/liujingjing/ljj/work/xiaochengx/code/backend/app/controller/mini.ts change
+2026-07-04 14:46:05,457 INFO 89172 [egg-watcher] Received a change event from eventSource: {"event":"change","path":"/Users/liujingjing/ljj/work/xiaochengx/code/backend/app/controller/mini.ts","stat":{"dev":16777230,"mode":33188,"nlink":1,"uid":501,"gid":20,"rdev":0,"blksize":4096,"ino":149214972,"size":6923,"blocks":16,"atimeMs":1783147565432.834,"mtimeMs":1783147565394.2397,"ctimeMs":1783147565394.2397,"birthtimeMs":1783087357582.6023},"remove":false,"isDirectory":false,"isFile":true}
+2026-07-04 14:46:05,659 WARN 8849 [agent:development] reload worker because /Users/liujingjing/ljj/work/xiaochengx/code/backend/app/controller/mini.ts change
+2026-07-04 14:46:05,457 INFO 8849 [egg-watcher] Received a change event from eventSource: {"event":"change","path":"/Users/liujingjing/ljj/work/xiaochengx/code/backend/app/controller/mini.ts","stat":{"dev":16777230,"mode":33188,"nlink":1,"uid":501,"gid":20,"rdev":0,"blksize":4096,"ino":149214972,"size":6923,"blocks":16,"atimeMs":1783147565432.834,"mtimeMs":1783147565394.2397,"ctimeMs":1783147565394.2397,"birthtimeMs":1783087357582.6023},"remove":false,"isDirectory":false,"isFile":true}

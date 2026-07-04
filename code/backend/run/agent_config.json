@@ -1,0 +1,588 @@
+{
+  "config": {
+    "session": {
+      "maxAge": 86400000,
+      "key": "EGG_SESS",
+      "httpOnly": true,
+      "encrypt": true,
+      "logValue": true
+    },
+    "security": {
+      "domainWhiteList": [],
+      "protocolWhiteList": [],
+      "defaultMiddleware": "csrf,hsts,methodnoallow,noopen,nosniff,csp,xssProtection,xframe,dta",
+      "csrf": {
+        "enable": false,
+        "type": "ctoken",
+        "ignoreJSON": false,
+        "useSession": false,
+        "cookieName": "csrfToken",
+        "sessionName": "csrfToken",
+        "headerName": "x-csrf-token",
+        "bodyName": "_csrf",
+        "queryName": "_csrf",
+        "rotateWhenInvalid": false,
+        "supportedRequests": [
+          {
+            "path": {},
+            "methods": [
+              "POST",
+              "PATCH",
+              "DELETE",
+              "PUT",
+              "CONNECT"
+            ]
+          }
+        ],
+        "refererWhiteList": [],
+        "cookieOptions": {
+          "signed": false
+        }
+      },
+      "xframe": {
+        "enable": true,
+        "value": "SAMEORIGIN"
+      },
+      "hsts": {
+        "enable": false,
+        "maxAge": 31536000,
+        "includeSubdomains": false
+      },
+      "dta": {
+        "enable": true
+      },
+      "methodnoallow": {
+        "enable": true
+      },
+      "noopen": {
+        "enable": true
+      },
+      "nosniff": {
+        "enable": true
+      },
+      "referrerPolicy": {
+        "enable": false,
+        "value": "no-referrer-when-downgrade"
+      },
+      "xssProtection": {
+        "enable": true,
+        "value": "1; mode=block"
+      },
+      "csp": {
+        "enable": false,
+        "policy": {}
+      },
+      "ssrf": {
+        "ipBlackList": null,
+        "ipExceptionList": null,
+        "hostnameExceptionList": null,
+        "checkAddress": null
+      },
+      "_protocolWhiteListSet": "<Set>"
+    },
+    "helper": {
+      "shtml": {}
+    },
+    "jsonp": {
+      "limit": 50,
+      "callback": [
+        "_callback",
+        "callback"
+      ],
+      "csrf": false
+    },
+    "onerror": {
+      "errorPageUrl": "",
+      "appErrorFilter": null,
+      "templatePath": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-onerror/lib/onerror_page.mustache"
+    },
+    "i18n": {
+      "defaultLocale": "en_US",
+      "dirs": [],
+      "queryField": "locale",
+      "cookieField": "locale",
+      "cookieDomain": "",
+      "cookieMaxAge": "1y"
+    },
+    "watcher": {
+      "type": "development",
+      "eventSources": {
+        "default": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-watcher/lib/event-sources/default",
+        "development": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-watcher/lib/event-sources/development"
+      }
+    },
+    "customLogger": {
+      "scheduleLogger": {
+        "consoleLevel": "NONE",
+        "file": "egg-schedule.log"
+      }
+    },
+    "schedule": {
+      "directory": []
+    },
+    "multipart": {
+      "mode": "file",
+      "autoFields": false,
+      "defaultCharset": "utf8",
+      "defaultParamCharset": "utf8",
+      "fieldNameSize": 100,
+      "fieldSize": "100kb",
+      "fields": 10,
+      "fileSize": "10mb",
+      "files": 10,
+      "fileExtensions": [],
+      "whitelist": null,
+      "allowArrayField": false,
+      "tmpdir": "/var/folders/f3/lcyxmfyd017gl8xlqyx2b5fw0000gn/T/egg-multipart-tmp/miniproduct-order-backend",
+      "cleanSchedule": {
+        "cron": "0 30 4 * * *",
+        "disable": false
+      }
+    },
+    "development": {
+      "watchDirs": [],
+      "ignoreDirs": [],
+      "fastReady": false,
+      "reloadOnDebug": true,
+      "overrideDefault": false,
+      "overrideIgnore": false
+    },
+    "logrotator": {
+      "filesRotateByHour": null,
+      "hourDelimiter": "-",
+      "filesRotateBySize": null,
+      "maxFileSize": 52428800,
+      "maxFiles": 10,
+      "rotateDuration": 60000,
+      "maxDays": 31
+    },
+    "static": {
+      "prefix": "/public/",
+      "dir": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/app/public",
+      "dynamic": true,
+      "preload": false,
+      "buffer": false,
+      "maxFiles": 1000
+    },
+    "view": {
+      "root": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/app/view",
+      "cache": false,
+      "defaultExtension": ".html",
+      "defaultViewEngine": "",
+      "mapping": {}
+    },
+    "cors": {
+      "origin": "*",
+      "allowMethods": "GET,HEAD,PUT,POST,DELETE,PATCH,OPTIONS"
+    },
+    "jwt": {
+      "secret": "<String len: 18>",
+      "enable": false
+    },
+    "sequelize": {
+      "dialect": "mysql",
+      "database": "miniproduct_order",
+      "host": "127.0.0.1",
+      "port": 3307,
+      "username": "app",
+      "password": "<String len: 3>",
+      "timezone": "+00:00",
+      "define": {
+        "underscored": true,
+        "freezeTableName": true
+      }
+    },
+    "env": "local",
+    "name": "miniproduct-order-backend",
+    "keys": "<String len: 50>",
+    "cookies": {},
+    "proxy": false,
+    "maxIpsCount": 0,
+    "maxProxyCount": 0,
+    "protocolHeaders": "x-forwarded-proto",
+    "ipHeaders": "x-forwarded-for",
+    "hostHeaders": "",
+    "pkg": {
+      "name": "miniproduct-order-backend",
+      "version": "0.1.0",
+      "private": true,
+      "egg": {
+        "typescript": true,
+        "declarations": true
+      },
+      "scripts": {
+        "dev": "egg-bin dev --ts",
+        "dev:backend": "egg-bin dev --ts",
+        "start": "egg-scripts start --title=egg-miniproduct-order",
+        "stop": "egg-scripts stop --title=egg-miniproduct-order",
+        "lint": "eslint . --ext .ts"
+      },
+      "dependencies": {
+        "@eggjs/tegg": "latest",
+        "ali-oss": "^6.23.0",
+        "bcryptjs": "latest",
+        "dotenv": "^17.4.2",
+        "egg": "latest",
+        "egg-cors": "latest",
+        "egg-jwt": "latest",
+        "egg-scripts": "latest",
+        "egg-sequelize": "latest",
+        "mysql2": "latest",
+        "sequelize": "latest"
+      },
+      "devDependencies": {
+        "@types/ali-oss": "^6.23.3",
+        "@types/bcryptjs": "latest",
+        "@types/node": "latest",
+        "egg-bin": "latest",
+        "egg-ts-helper": "latest",
+        "typescript": "latest"
+      }
+    },
+    "baseDir": "/Users/liujingjing/ljj/work/xiaochengx/code/backend",
+    "HOME": "/Users/liujingjing",
+    "rundir": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/run",
+    "dump": {
+      "ignore": "<Set>",
+      "timing": {
+        "slowBootActionMinDuration": 5000
+      }
+    },
+    "confusedConfigurations": {
+      "bodyparser": "bodyParser",
+      "notFound": "notfound",
+      "sitefile": "siteFile",
+      "middlewares": "middleware",
+      "httpClient": "httpclient"
+    },
+    "notfound": {
+      "pageUrl": ""
+    },
+    "siteFile": {
+      "/favicon.ico": "<Buffer len: 6463>",
+      "cacheControl": "public, max-age=2592000"
+    },
+    "bodyParser": {
+      "enable": true,
+      "encoding": "utf8",
+      "formLimit": "1mb",
+      "jsonLimit": "1mb",
+      "textLimit": "1mb",
+      "strict": true,
+      "queryString": {
+        "arrayLimit": 100,
+        "depth": 5,
+        "parameterLimit": 1000
+      },
+      "onerror": "<Function onerror>"
+    },
+    "logger": {
+      "dir": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/logs/miniproduct-order-backend",
+      "encoding": "utf8",
+      "env": "local",
+      "level": "INFO",
+      "consoleLevel": "INFO",
+      "disableConsoleAfterReady": false,
+      "outputJSON": false,
+      "buffer": true,
+      "appLogName": "miniproduct-order-backend-web.log",
+      "coreLogName": "egg-web.log",
+      "agentLogName": "egg-agent.log",
+      "errorLogName": "common-error.log",
+      "coreLogger": {
+        "consoleLevel": "WARN"
+      },
+      "allowDebugAtProd": false,
+      "enablePerformanceTimer": false,
+      "enableFastContextLogger": false,
+      "type": "agent",
+      "localStorage": "<AsyncLocalStorage>"
+    },
+    "httpclient": {
+      "enableDNSCache": false,
+      "dnsCacheLookupInterval": 10000,
+      "dnsCacheMaxLength": 1000,
+      "request": {
+        "timeout": 5000
+      },
+      "httpAgent": {
+        "keepAlive": true,
+        "freeSocketTimeout": 4000,
+        "maxSockets": 9007199254740991,
+        "maxFreeSockets": 256
+      },
+      "httpsAgent": {
+        "keepAlive": true,
+        "freeSocketTimeout": 4000,
+        "maxSockets": 9007199254740991,
+        "maxFreeSockets": 256
+      },
+      "useHttpClientNext": false
+    },
+    "meta": {
+      "enable": true,
+      "logging": false
+    },
+    "coreMiddleware": [
+      "meta",
+      "siteFile",
+      "notfound",
+      "bodyParser",
+      "overrideMethod"
+    ],
+    "workerStartTimeout": 600000,
+    "serverTimeout": null,
+    "cluster": {
+      "listen": {
+        "path": "",
+        "port": 7001,
+        "hostname": ""
+      }
+    },
+    "clusterClient": {
+      "maxWaitTime": 60000,
+      "responseTimeout": 60000
+    },
+    "onClientError": null,
+    "middleware": [
+      "errorHandler"
+    ],
+    "coreMiddlewares": "~config~coreMiddleware",
+    "appMiddlewares": "~config~middleware",
+    "appMiddleware": "~config~middleware"
+  },
+  "plugins": {
+    "onerror": {
+      "enable": true,
+      "package": "egg-onerror",
+      "name": "onerror",
+      "dependencies": [],
+      "optionalDependencies": [
+        "jsonp"
+      ],
+      "env": [],
+      "from": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg/config/plugin.js",
+      "path": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-onerror",
+      "version": "2.4.0"
+    },
+    "session": {
+      "enable": true,
+      "package": "egg-session",
+      "name": "session",
+      "dependencies": [],
+      "optionalDependencies": [],
+      "env": [],
+      "from": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg/config/plugin.js",
+      "path": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-session",
+      "version": "3.3.0"
+    },
+    "i18n": {
+      "enable": true,
+      "package": "egg-i18n",
+      "name": "i18n",
+      "dependencies": [],
+      "optionalDependencies": [],
+      "env": [],
+      "from": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg/config/plugin.js",
+      "path": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-i18n",
+      "version": "2.1.1"
+    },
+    "watcher": {
+      "enable": true,
+      "package": "egg-watcher",
+      "name": "watcher",
+      "dependencies": [],
+      "optionalDependencies": [],
+      "env": [],
+      "from": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg/config/plugin.js",
+      "path": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-watcher",
+      "version": "3.1.1",
+      "dependents": [
+        "development"
+      ]
+    },
+    "multipart": {
+      "enable": true,
+      "package": "egg-multipart",
+      "name": "multipart",
+      "dependencies": [],
+      "optionalDependencies": [
+        "schedule"
+      ],
+      "env": [],
+      "from": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg/config/plugin.js",
+      "path": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-multipart",
+      "version": "3.5.0"
+    },
+    "security": {
+      "enable": true,
+      "package": "egg-security",
+      "name": "security",
+      "dependencies": [],
+      "optionalDependencies": [
+        "session"
+      ],
+      "env": [],
+      "from": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg/config/plugin.js",
+      "path": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-security",
+      "version": "3.7.0"
+    },
+    "development": {
+      "enable": true,
+      "package": "egg-development",
+      "name": "development",
+      "dependencies": [
+        "watcher"
+      ],
+      "optionalDependencies": [],
+      "env": [
+        "local"
+      ],
+      "from": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg/config/plugin.js",
+      "path": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-development",
+      "version": "3.0.2"
+    },
+    "logrotator": {
+      "enable": true,
+      "package": "egg-logrotator",
+      "name": "logrotator",
+      "dependencies": [
+        "schedule"
+      ],
+      "optionalDependencies": [],
+      "env": [],
+      "from": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg/config/plugin.js",
+      "path": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-logrotator",
+      "version": "3.2.0"
+    },
+    "schedule": {
+      "enable": true,
+      "package": "egg-schedule",
+      "name": "schedule",
+      "dependencies": [],
+      "optionalDependencies": [],
+      "env": [],
+      "from": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg/config/plugin.js",
+      "path": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-schedule",
+      "version": "4.0.1",
+      "dependents": [
+        "logrotator"
+      ]
+    },
+    "static": {
+      "enable": true,
+      "package": "egg-static",
+      "name": "static",
+      "dependencies": [],
+      "optionalDependencies": [],
+      "env": [],
+      "from": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg/config/plugin.js",
+      "path": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-static",
+      "version": "2.3.1"
+    },
+    "jsonp": {
+      "enable": true,
+      "package": "egg-jsonp",
+      "name": "jsonp",
+      "dependencies": [],
+      "optionalDependencies": [
+        "security"
+      ],
+      "env": [],
+      "from": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg/config/plugin.js",
+      "path": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-jsonp",
+      "version": "2.0.0"
+    },
+    "view": {
+      "enable": true,
+      "package": "egg-view",
+      "name": "view",
+      "dependencies": [],
+      "optionalDependencies": [],
+      "env": [],
+      "from": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg/config/plugin.js",
+      "path": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-view",
+      "version": "2.1.4"
+    },
+    "cors": {
+      "enable": true,
+      "package": "egg-cors",
+      "name": "cors",
+      "dependencies": [],
+      "optionalDependencies": [],
+      "env": [],
+      "from": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/config/plugin.ts",
+      "path": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-cors",
+      "version": "3.0.1"
+    },
+    "jwt": {
+      "enable": true,
+      "package": "egg-jwt",
+      "name": "jwt",
+      "dependencies": [],
+      "optionalDependencies": [
+        "onerror"
+      ],
+      "env": [],
+      "from": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/config/plugin.ts",
+      "path": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-jwt",
+      "version": "3.1.7"
+    },
+    "sequelize": {
+      "enable": true,
+      "package": "egg-sequelize",
+      "name": "sequelize",
+      "dependencies": [],
+      "optionalDependencies": [],
+      "env": [],
+      "from": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/config/plugin.ts",
+      "path": "/Users/liujingjing/ljj/work/xiaochengx/code/backend/node_modules/egg-sequelize",
+      "version": "6.0.0"
+    }
+  },
+  "appInfo": {
+    "name": "miniproduct-order-backend",
+    "baseDir": "/Users/liujingjing/ljj/work/xiaochengx/code/backend",
+    "env": "local",
+    "scope": "",
+    "HOME": "/Users/liujingjing",
+    "pkg": {
+      "name": "miniproduct-order-backend",
+      "version": "0.1.0",
+      "private": true,
+      "egg": {
+        "typescript": true,
+        "declarations": true
+      },
+      "scripts": {
+        "dev": "egg-bin dev --ts",
+        "dev:backend": "egg-bin dev --ts",
+        "start": "egg-scripts start --title=egg-miniproduct-order",
+        "stop": "egg-scripts stop --title=egg-miniproduct-order",
+        "lint": "eslint . --ext .ts"
+      },
+      "dependencies": {
+        "@eggjs/tegg": "latest",
+        "ali-oss": "^6.23.0",
+        "bcryptjs": "latest",
+        "dotenv": "^17.4.2",
+        "egg": "latest",
+        "egg-cors": "latest",
+        "egg-jwt": "latest",
+        "egg-scripts": "latest",
+        "egg-sequelize": "latest",
+        "mysql2": "latest",
+        "sequelize": "latest"
+      },
+      "devDependencies": {
+        "@types/ali-oss": "^6.23.3",
+        "@types/bcryptjs": "latest",
+        "@types/node": "latest",
+        "egg-bin": "latest",
+        "egg-ts-helper": "latest",
+        "typescript": "latest"
+      }
+    },
+    "root": "/Users/liujingjing/ljj/work/xiaochengx/code/backend"
+  }
+}

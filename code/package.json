@@ -1,0 +1,13 @@
+{
+  "name": "miniproduct-order",
+  "private": true,
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:admin": "npm --prefix admin-web run dev",
+    "install:all": "npm install --prefix backend && npm install --prefix admin-web"
+  },
+  "workspaces": [
+    "backend",
+    "admin-web"
+  ]
+}
